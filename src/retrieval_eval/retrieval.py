@@ -144,7 +144,8 @@ class HashingEmbedder:
 
 def _l2(x: FloatArray) -> FloatArray:
     norms = np.linalg.norm(x, axis=1, keepdims=True)
-    return (x / np.maximum(norms, 1e-12)).astype(np.float32)
+    out: FloatArray = np.asarray(x / np.maximum(norms, 1e-12), dtype=np.float32)
+    return out
 
 
 class DenseRetriever(Retriever):

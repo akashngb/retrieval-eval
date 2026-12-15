@@ -1,0 +1,1143 @@
+{
+  "command": "python scripts/benchmark.py",
+  "corpus": {
+    "chunkers": [
+      {
+        "name": "fixed",
+        "overlap": 32,
+        "size": 128
+      },
+      {
+        "max_words": 128,
+        "name": "sentence"
+      },
+      {
+        "max_words": 128,
+        "name": "heading",
+        "section_level": 2
+      }
+    ],
+    "commit": "144d6977b2b01ac1cbd220de754c0a005616760b",
+    "corpus_countries": [
+      "Antigua and Barbuda",
+      "United Arab Emirates",
+      "Algeria",
+      "Azerbaijan",
+      "Armenia",
+      "Andorra",
+      "Angola",
+      "Bahrain",
+      "Botswana",
+      "Belgium",
+      "The Bahamas",
+      "Bangladesh",
+      "Belize",
+      "Bolivia",
+      "Belarus",
+      "Solomon Islands",
+      "Brazil",
+      "Bhutan",
+      "Bulgaria",
+      "Brunei",
+      "Burundi",
+      "Cambodia",
+      "Chad",
+      "Democratic Republic of the Congo",
+      "China",
+      "Cameroon",
+      "Colombia",
+      "Costa Rica",
+      "Cuba",
+      "Denmark",
+      "Dominica",
+      "Ecuador",
+      "Ireland",
+      "Estonia",
+      "Czechia",
+      "France",
+      "Georgia",
+      "Ghana",
+      "Grenada",
+      "Germany",
+      "Guinea",
+      "Guyana",
+      "Haiti",
+      "Croatia",
+      "Iceland",
+      "Iran",
+      "Italy",
+      "Cote d'Ivoire",
+      "Japan",
+      "Jamaica",
+      "Kyrgyzstan",
+      "Kiribati",
+      "Kuwait",
+      "Kazakhstan",
+      "Laos",
+      "Lithuania",
+      "Slovakia",
+      "Libya",
+      "Mongolia",
+      "Malawi",
+      "Montenegro",
+      "Mali",
+      "Mexico",
+      "Malaysia",
+      "Vanuatu",
+      "New Zealand",
+      "South Sudan",
+      "Peru",
+      "Pakistan",
+      "Poland",
+      "Papua New Guinea",
+      "Russia",
+      "Rwanda",
+      "South Africa",
+      "Senegal",
+      "Sierra Leone",
+      "Somalia",
+      "Spain",
+      "Saint Lucia",
+      "Sweden",
+      "Syria",
+      "Switzerland",
+      "Trinidad and Tobago",
+      "Togo",
+      "Sao Tome and Principe",
+      "Timor-Leste",
+      "Turkey",
+      "Tuvalu",
+      "United Kingdom",
+      "Ukraine",
+      "United States",
+      "Burkina Faso",
+      "Uzbekistan",
+      "Saint Vincent and the Grenadines",
+      "Venezuela",
+      "Namibia",
+      "Samoa",
+      "Eswatini",
+      "Yemen",
+      "Zimbabwe"
+    ],
+    "holdout_countries": [
+      "Argentina",
+      "Austria",
+      "Benin",
+      "Republic of the Congo",
+      "Egypt",
+      "Finland",
+      "Indonesia",
+      "Israel",
+      "South Korea",
+      "Kosovo",
+      "Latvia",
+      "Morocco",
+      "Mozambique",
+      "Niger",
+      "Suriname",
+      "Panama",
+      "Qatar",
+      "Romania",
+      "San Marino",
+      "Tanzania"
+    ],
+    "n_chunks": {
+      "fixed": 3740,
+      "heading": 3829,
+      "sentence": 3088
+    },
+    "n_documents": 100,
+    "n_words": 357361,
+    "source": "CIA World Factbook via github.com/factbook/factbook.json",
+    "split_seed": 7
+  },
+  "dataset": {
+    "config": {
+      "adversarial_pool_fraction": 0.3,
+      "min_comparison_gap": 0.05,
+      "n_adversarial": 150,
+      "n_multi_hop": 150,
+      "n_single_hop": 150,
+      "n_unanswerable": 100,
+      "seed": 13
+    },
+    "corpus_docs_sha256": "d3d491250286f07d5e915213c4a60c3e30720e0268055cb9199e7c04d4f9cdd0",
+    "generator": "TemplateGenerator",
+    "n_planted_docs": 150,
+    "n_questions": 550,
+    "questions_sha256": "042eff4a589fb549d23e4c1eb00228ec73d8b1f3cff6e57bd2945218525287cc",
+    "stats": {
+      "category:adversarial": 150,
+      "category:multi_hop": 150,
+      "category:single_hop": 150,
+      "category:unanswerable": 100,
+      "dropped:bridge_ambiguous_capital": 1,
+      "dropped:comparison_too_close": 5,
+      "dropped:unanswerable_value_in_corpus": 38
+    }
+  },
+  "environment": {
+    "fastembed": "0.10.0",
+    "numpy": "2.5.3",
+    "onnxruntime": "1.29.0",
+    "python": "3.13.18",
+    "retrieval-eval": "0.1.0"
+  },
+  "hand_labels": {
+    "attribution": {
+      "accuracy": 1.0,
+      "cohen_kappa": 1.0,
+      "disagreements": [],
+      "hand_supported": 25,
+      "n": 60,
+      "scorer_supported": 25
+    },
+    "items": {
+      "invalid": [],
+      "n_labelled": 40,
+      "per_category": {
+        "adversarial": {
+          "valid": 10
+        },
+        "multi_hop": {
+          "valid": 10
+        },
+        "single_hop": {
+          "valid": 10
+        },
+        "unanswerable": {
+          "valid": 10
+        }
+      },
+      "valid_rate": 1.0
+    }
+  },
+  "runs": {
+    "bm25-fixed": {
+      "config": {
+        "answerer": "extractive",
+        "chunker": "fixed",
+        "dataset_questions_sha256": "042eff4a589fb549d23e4c1eb00228ec73d8b1f3cff6e57bd2945218525287cc",
+        "embedder": "BAAI/bge-small-en-v1.5",
+        "k": 10,
+        "n_chunks": 3890,
+        "n_questions": 550,
+        "retriever": "bm25",
+        "timing_seconds": {
+          "index": 0.41,
+          "search": 0.06
+        },
+        "top_n": 5
+      },
+      "correct_but_non_gold_citation": 18,
+      "headline": {
+        "gap": {
+          "ci_high": 0.7333333333333333,
+          "ci_low": 0.5766666666666667,
+          "gap": 0.6533333333333333,
+          "n_boot": 2000,
+          "seed": 0
+        },
+        "refusal": {
+          "ci_high": 0.95,
+          "ci_low": 0.82,
+          "mean": 0.89
+        }
+      },
+      "metrics": {
+        "adversarial": {
+          "all@1": 0.04,
+          "all@10": 0.7666666666666667,
+          "all@5": 0.64,
+          "attribution_precision": 0.0364963503649635,
+          "correctness": 0.06333333333333334,
+          "distractor_win_rate": 0.9466666666666667,
+          "mrr@10": 0.3148941798941799,
+          "n": 150,
+          "n_attributed": 137,
+          "pass_rate": 0.03333333333333333,
+          "recall@1": 0.04,
+          "recall@10": 0.7666666666666667,
+          "recall@5": 0.64,
+          "refusal_rate": 0.08666666666666667
+        },
+        "all_answerable": {
+          "all@1": 0.19111111111111112,
+          "all@10": 0.6622222222222223,
+          "all@5": 0.5555555555555556,
+          "attribution_precision": 0.4288135593220339,
+          "correctness": 0.30444444444444446,
+          "distractor_win_rate": 0.9466666666666667,
+          "mrr@10": 0.497842151675485,
+          "n": 450,
+          "n_attributed": 295,
+          "pass_rate": 0.29333333333333333,
+          "recall@1": 0.2577777777777778,
+          "recall@10": 0.7422222222222222,
+          "recall@5": 0.64,
+          "refusal_rate": 0.34444444444444444
+        },
+        "multi_hop": {
+          "all@1": 0.07333333333333333,
+          "all@10": 0.34,
+          "all@5": 0.22666666666666666,
+          "attribution_precision": 0.4696969696969697,
+          "correctness": 0.13333333333333333,
+          "mrr@10": 0.5841349206349207,
+          "n": 150,
+          "n_attributed": 33,
+          "pass_rate": 0.13333333333333333,
+          "recall@1": 0.2733333333333333,
+          "recall@10": 0.58,
+          "recall@5": 0.48,
+          "refusal_rate": 0.78
+        },
+        "single_hop": {
+          "all@1": 0.46,
+          "all@10": 0.88,
+          "all@5": 0.8,
+          "attribution_precision": 0.848,
+          "correctness": 0.7166666666666667,
+          "mrr@10": 0.5944973544973545,
+          "n": 150,
+          "n_attributed": 125,
+          "pass_rate": 0.7133333333333334,
+          "recall@1": 0.46,
+          "recall@10": 0.88,
+          "recall@5": 0.8,
+          "refusal_rate": 0.16666666666666666
+        },
+        "unanswerable": {
+          "correctness": 0.89,
+          "n": 100,
+          "pass_rate": 0.89,
+          "refusal_rate": 0.89
+        }
+      }
+    },
+    "bm25-heading": {
+      "config": {
+        "answerer": "extractive",
+        "chunker": "heading",
+        "dataset_questions_sha256": "042eff4a589fb549d23e4c1eb00228ec73d8b1f3cff6e57bd2945218525287cc",
+        "embedder": "BAAI/bge-small-en-v1.5",
+        "k": 10,
+        "n_chunks": 4129,
+        "n_questions": 550,
+        "retriever": "bm25",
+        "timing_seconds": {
+          "index": 0.34,
+          "search": 0.06
+        },
+        "top_n": 5
+      },
+      "correct_but_non_gold_citation": 16,
+      "headline": {
+        "gap": {
+          "ci_high": 0.5499999999999999,
+          "ci_low": 0.37666666666666665,
+          "gap": 0.4633333333333334,
+          "n_boot": 2000,
+          "seed": 0
+        },
+        "refusal": {
+          "ci_high": 0.95,
+          "ci_low": 0.82,
+          "mean": 0.89
+        }
+      },
+      "metrics": {
+        "adversarial": {
+          "all@1": 0.08,
+          "all@10": 0.6133333333333333,
+          "all@5": 0.4666666666666667,
+          "attribution_precision": 0.07575757575757576,
+          "correctness": 0.09666666666666666,
+          "distractor_win_rate": 0.8933333333333333,
+          "mrr@10": 0.2634047619047619,
+          "n": 150,
+          "n_attributed": 132,
+          "pass_rate": 0.06666666666666667,
+          "recall@1": 0.08,
+          "recall@10": 0.6133333333333333,
+          "recall@5": 0.4666666666666667,
+          "refusal_rate": 0.12
+        },
+        "all_answerable": {
+          "all@1": 0.16,
+          "all@10": 0.5133333333333333,
+          "all@5": 0.3933333333333333,
+          "attribution_precision": 0.40674603174603174,
+          "correctness": 0.2477777777777778,
+          "distractor_win_rate": 0.8933333333333333,
+          "mrr@10": 0.3861005291005291,
+          "n": 450,
+          "n_attributed": 252,
+          "pass_rate": 0.23777777777777778,
+          "recall@1": 0.2111111111111111,
+          "recall@10": 0.5877777777777777,
+          "recall@5": 0.4711111111111111,
+          "refusal_rate": 0.44
+        },
+        "multi_hop": {
+          "all@1": 0.03333333333333333,
+          "all@10": 0.20666666666666667,
+          "all@5": 0.11333333333333333,
+          "attribution_precision": 0.4473684210526316,
+          "correctness": 0.08666666666666667,
+          "mrr@10": 0.43094179894179896,
+          "n": 150,
+          "n_attributed": 19,
+          "pass_rate": 0.08666666666666667,
+          "recall@1": 0.18666666666666668,
+          "recall@10": 0.43,
+          "recall@5": 0.3466666666666667,
+          "refusal_rate": 0.8733333333333333
+        },
+        "single_hop": {
+          "all@1": 0.36666666666666664,
+          "all@10": 0.72,
+          "all@5": 0.6,
+          "attribution_precision": 0.8316831683168316,
+          "correctness": 0.56,
+          "mrr@10": 0.4639550264550264,
+          "n": 150,
+          "n_attributed": 101,
+          "pass_rate": 0.56,
+          "recall@1": 0.36666666666666664,
+          "recall@10": 0.72,
+          "recall@5": 0.6,
+          "refusal_rate": 0.32666666666666666
+        },
+        "unanswerable": {
+          "correctness": 0.89,
+          "n": 100,
+          "pass_rate": 0.89,
+          "refusal_rate": 0.89
+        }
+      }
+    },
+    "bm25-sentence": {
+      "config": {
+        "answerer": "extractive",
+        "chunker": "sentence",
+        "dataset_questions_sha256": "042eff4a589fb549d23e4c1eb00228ec73d8b1f3cff6e57bd2945218525287cc",
+        "embedder": "BAAI/bge-small-en-v1.5",
+        "k": 10,
+        "n_chunks": 3238,
+        "n_questions": 550,
+        "retriever": "bm25",
+        "timing_seconds": {
+          "index": 0.3,
+          "search": 0.05
+        },
+        "top_n": 5
+      },
+      "correct_but_non_gold_citation": 19,
+      "headline": {
+        "gap": {
+          "ci_high": 0.6566666666666666,
+          "ci_low": 0.49666666666666665,
+          "gap": 0.5766666666666667,
+          "n_boot": 2000,
+          "seed": 0
+        },
+        "refusal": {
+          "ci_high": 0.96,
+          "ci_low": 0.85,
+          "mean": 0.91
+        }
+      },
+      "metrics": {
+        "adversarial": {
+          "all@1": 0.04666666666666667,
+          "all@10": 0.7466666666666667,
+          "all@5": 0.58,
+          "attribution_precision": 0.050724637681159424,
+          "correctness": 0.07666666666666666,
+          "distractor_win_rate": 0.94,
+          "mrr@10": 0.29384126984126985,
+          "n": 150,
+          "n_attributed": 138,
+          "pass_rate": 0.04666666666666667,
+          "recall@1": 0.04666666666666667,
+          "recall@10": 0.7466666666666667,
+          "recall@5": 0.58,
+          "refusal_rate": 0.08
+        },
+        "all_answerable": {
+          "all@1": 0.16,
+          "all@10": 0.6155555555555555,
+          "all@5": 0.5022222222222222,
+          "attribution_precision": 0.43133802816901406,
+          "correctness": 0.29888888888888887,
+          "distractor_win_rate": 0.94,
+          "mrr@10": 0.42644620811287476,
+          "n": 450,
+          "n_attributed": 284,
+          "pass_rate": 0.28888888888888886,
+          "recall@1": 0.20555555555555555,
+          "recall@10": 0.7033333333333334,
+          "recall@5": 0.5777777777777777,
+          "refusal_rate": 0.3688888888888889
+        },
+        "multi_hop": {
+          "all@1": 0.06,
+          "all@10": 0.26,
+          "all@5": 0.19333333333333333,
+          "attribution_precision": 0.5303030303030303,
+          "correctness": 0.16666666666666666,
+          "mrr@10": 0.4662248677248677,
+          "n": 150,
+          "n_attributed": 33,
+          "pass_rate": 0.16666666666666666,
+          "recall@1": 0.19666666666666666,
+          "recall@10": 0.5233333333333333,
+          "recall@5": 0.42,
+          "refusal_rate": 0.78
+        },
+        "single_hop": {
+          "all@1": 0.37333333333333335,
+          "all@10": 0.84,
+          "all@5": 0.7333333333333333,
+          "attribution_precision": 0.8672566371681416,
+          "correctness": 0.6533333333333333,
+          "mrr@10": 0.5192724867724867,
+          "n": 150,
+          "n_attributed": 113,
+          "pass_rate": 0.6533333333333333,
+          "recall@1": 0.37333333333333335,
+          "recall@10": 0.84,
+          "recall@5": 0.7333333333333333,
+          "refusal_rate": 0.24666666666666667
+        },
+        "unanswerable": {
+          "correctness": 0.91,
+          "n": 100,
+          "pass_rate": 0.91,
+          "refusal_rate": 0.91
+        }
+      }
+    },
+    "dense-fixed": {
+      "config": {
+        "answerer": "extractive",
+        "chunker": "fixed",
+        "dataset_questions_sha256": "042eff4a589fb549d23e4c1eb00228ec73d8b1f3cff6e57bd2945218525287cc",
+        "embedder": "BAAI/bge-small-en-v1.5",
+        "k": 10,
+        "n_chunks": 3890,
+        "n_questions": 550,
+        "retriever": "dense",
+        "timing_seconds": {
+          "index": 0.33,
+          "search": 13.96
+        },
+        "top_n": 5
+      },
+      "correct_but_non_gold_citation": 20,
+      "headline": {
+        "gap": {
+          "ci_high": 0.7033333333333334,
+          "ci_low": 0.5366666666666666,
+          "gap": 0.6200000000000001,
+          "n_boot": 2000,
+          "seed": 0
+        },
+        "refusal": {
+          "ci_high": 0.98,
+          "ci_low": 0.89,
+          "mean": 0.94
+        }
+      },
+      "metrics": {
+        "adversarial": {
+          "all@1": 0.07333333333333333,
+          "all@10": 0.9466666666666667,
+          "all@5": 0.8266666666666667,
+          "attribution_precision": 0.11764705882352941,
+          "correctness": 0.13666666666666666,
+          "distractor_win_rate": 0.8533333333333334,
+          "mrr@10": 0.38735449735449734,
+          "n": 150,
+          "n_attributed": 136,
+          "pass_rate": 0.10666666666666667,
+          "recall@1": 0.07333333333333333,
+          "recall@10": 0.9466666666666667,
+          "recall@5": 0.8266666666666667,
+          "refusal_rate": 0.09333333333333334
+        },
+        "all_answerable": {
+          "all@1": 0.2088888888888889,
+          "all@10": 0.8711111111111111,
+          "all@5": 0.7622222222222222,
+          "attribution_precision": 0.5363924050632911,
+          "correctness": 0.4,
+          "distractor_win_rate": 0.8533333333333334,
+          "mrr@10": 0.6014541446208114,
+          "n": 450,
+          "n_attributed": 316,
+          "pass_rate": 0.3888888888888889,
+          "recall@1": 0.3011111111111111,
+          "recall@10": 0.9166666666666666,
+          "recall@5": 0.8266666666666667,
+          "refusal_rate": 0.29777777777777775
+        },
+        "multi_hop": {
+          "all@1": 0.02666666666666667,
+          "all@10": 0.7,
+          "all@5": 0.56,
+          "attribution_precision": 0.81,
+          "correctness": 0.30666666666666664,
+          "mrr@10": 0.7371851851851852,
+          "n": 150,
+          "n_attributed": 50,
+          "pass_rate": 0.30666666666666664,
+          "recall@1": 0.30333333333333334,
+          "recall@10": 0.8366666666666667,
+          "recall@5": 0.7533333333333333,
+          "refusal_rate": 0.6666666666666666
+        },
+        "single_hop": {
+          "all@1": 0.5266666666666666,
+          "all@10": 0.9666666666666667,
+          "all@5": 0.9,
+          "attribution_precision": 0.8692307692307693,
+          "correctness": 0.7566666666666667,
+          "mrr@10": 0.6798227513227514,
+          "n": 150,
+          "n_attributed": 130,
+          "pass_rate": 0.7533333333333333,
+          "recall@1": 0.5266666666666666,
+          "recall@10": 0.9666666666666667,
+          "recall@5": 0.9,
+          "refusal_rate": 0.13333333333333333
+        },
+        "unanswerable": {
+          "correctness": 0.94,
+          "n": 100,
+          "pass_rate": 0.94,
+          "refusal_rate": 0.94
+        }
+      }
+    },
+    "dense-heading": {
+      "config": {
+        "answerer": "extractive",
+        "chunker": "heading",
+        "dataset_questions_sha256": "042eff4a589fb549d23e4c1eb00228ec73d8b1f3cff6e57bd2945218525287cc",
+        "embedder": "BAAI/bge-small-en-v1.5",
+        "k": 10,
+        "n_chunks": 4129,
+        "n_questions": 550,
+        "retriever": "dense",
+        "timing_seconds": {
+          "index": 0.09,
+          "search": 13.84
+        },
+        "top_n": 5
+      },
+      "correct_but_non_gold_citation": 11,
+      "headline": {
+        "gap": {
+          "ci_high": 0.7400000000000001,
+          "ci_low": 0.5833333333333333,
+          "gap": 0.6633333333333333,
+          "n_boot": 2000,
+          "seed": 0
+        },
+        "refusal": {
+          "ci_high": 0.98,
+          "ci_low": 0.89,
+          "mean": 0.94
+        }
+      },
+      "metrics": {
+        "adversarial": {
+          "all@1": 0.12666666666666668,
+          "all@10": 1.0,
+          "all@5": 0.8933333333333333,
+          "attribution_precision": 0.18045112781954886,
+          "correctness": 0.19,
+          "distractor_win_rate": 0.7866666666666666,
+          "mrr@10": 0.46110582010582013,
+          "n": 150,
+          "n_attributed": 133,
+          "pass_rate": 0.16,
+          "recall@1": 0.12666666666666668,
+          "recall@10": 1.0,
+          "recall@5": 0.8933333333333333,
+          "refusal_rate": 0.11333333333333333
+        },
+        "all_answerable": {
+          "all@1": 0.2577777777777778,
+          "all@10": 0.8977777777777778,
+          "all@5": 0.8022222222222222,
+          "attribution_precision": 0.6181229773462783,
+          "correctness": 0.43666666666666665,
+          "distractor_win_rate": 0.7866666666666666,
+          "mrr@10": 0.6721613756613757,
+          "n": 450,
+          "n_attributed": 309,
+          "pass_rate": 0.4266666666666667,
+          "recall@1": 0.36777777777777776,
+          "recall@10": 0.9422222222222222,
+          "recall@5": 0.8677777777777778,
+          "refusal_rate": 0.31333333333333335
+        },
+        "multi_hop": {
+          "all@1": 0.02666666666666667,
+          "all@10": 0.6933333333333334,
+          "all@5": 0.52,
+          "attribution_precision": 0.9069767441860465,
+          "correctness": 0.26666666666666666,
+          "mrr@10": 0.7884338624338624,
+          "n": 150,
+          "n_attributed": 43,
+          "pass_rate": 0.26666666666666666,
+          "recall@1": 0.3566666666666667,
+          "recall@10": 0.8266666666666667,
+          "recall@5": 0.7166666666666667,
+          "refusal_rate": 0.7133333333333334
+        },
+        "single_hop": {
+          "all@1": 0.62,
+          "all@10": 1.0,
+          "all@5": 0.9933333333333333,
+          "attribution_precision": 0.9624060150375939,
+          "correctness": 0.8533333333333334,
+          "mrr@10": 0.7669444444444444,
+          "n": 150,
+          "n_attributed": 133,
+          "pass_rate": 0.8533333333333334,
+          "recall@1": 0.62,
+          "recall@10": 1.0,
+          "recall@5": 0.9933333333333333,
+          "refusal_rate": 0.11333333333333333
+        },
+        "unanswerable": {
+          "correctness": 0.94,
+          "n": 100,
+          "pass_rate": 0.94,
+          "refusal_rate": 0.94
+        }
+      }
+    },
+    "dense-sentence": {
+      "config": {
+        "answerer": "extractive",
+        "chunker": "sentence",
+        "dataset_questions_sha256": "042eff4a589fb549d23e4c1eb00228ec73d8b1f3cff6e57bd2945218525287cc",
+        "embedder": "BAAI/bge-small-en-v1.5",
+        "k": 10,
+        "n_chunks": 3238,
+        "n_questions": 550,
+        "retriever": "dense",
+        "timing_seconds": {
+          "index": 0.09,
+          "search": 14.17
+        },
+        "top_n": 5
+      },
+      "correct_but_non_gold_citation": 18,
+      "headline": {
+        "gap": {
+          "ci_high": 0.6733333333333333,
+          "ci_low": 0.5033333333333334,
+          "gap": 0.5900000000000001,
+          "n_boot": 2000,
+          "seed": 0
+        },
+        "refusal": {
+          "ci_high": 0.98,
+          "ci_low": 0.89,
+          "mean": 0.94
+        }
+      },
+      "metrics": {
+        "adversarial": {
+          "all@1": 0.07333333333333333,
+          "all@10": 0.8933333333333333,
+          "all@5": 0.7066666666666667,
+          "attribution_precision": 0.10218978102189781,
+          "correctness": 0.12333333333333334,
+          "distractor_win_rate": 0.8666666666666667,
+          "mrr@10": 0.3561507936507936,
+          "n": 150,
+          "n_attributed": 137,
+          "pass_rate": 0.09333333333333334,
+          "recall@1": 0.07333333333333333,
+          "recall@10": 0.8933333333333333,
+          "recall@5": 0.7066666666666667,
+          "refusal_rate": 0.08666666666666667
+        },
+        "all_answerable": {
+          "all@1": 0.17333333333333334,
+          "all@10": 0.8133333333333334,
+          "all@5": 0.6444444444444445,
+          "attribution_precision": 0.5049180327868853,
+          "correctness": 0.36333333333333334,
+          "distractor_win_rate": 0.8666666666666667,
+          "mrr@10": 0.5265837742504409,
+          "n": 450,
+          "n_attributed": 305,
+          "pass_rate": 0.35333333333333333,
+          "recall@1": 0.24444444444444444,
+          "recall@10": 0.8644444444444445,
+          "recall@5": 0.7255555555555555,
+          "refusal_rate": 0.32222222222222224
+        },
+        "multi_hop": {
+          "all@1": 0.013333333333333334,
+          "all@10": 0.66,
+          "all@5": 0.4,
+          "attribution_precision": 0.717391304347826,
+          "correctness": 0.25333333333333335,
+          "mrr@10": 0.6236693121693122,
+          "n": 150,
+          "n_attributed": 46,
+          "pass_rate": 0.25333333333333335,
+          "recall@1": 0.22666666666666666,
+          "recall@10": 0.8133333333333334,
+          "recall@5": 0.6433333333333333,
+          "refusal_rate": 0.6933333333333334
+        },
+        "single_hop": {
+          "all@1": 0.43333333333333335,
+          "all@10": 0.8866666666666667,
+          "all@5": 0.8266666666666667,
+          "attribution_precision": 0.8770491803278688,
+          "correctness": 0.7133333333333334,
+          "mrr@10": 0.5999312169312169,
+          "n": 150,
+          "n_attributed": 122,
+          "pass_rate": 0.7133333333333334,
+          "recall@1": 0.43333333333333335,
+          "recall@10": 0.8866666666666667,
+          "recall@5": 0.8266666666666667,
+          "refusal_rate": 0.18666666666666668
+        },
+        "unanswerable": {
+          "correctness": 0.94,
+          "n": 100,
+          "pass_rate": 0.94,
+          "refusal_rate": 0.94
+        }
+      }
+    },
+    "hybrid-fixed": {
+      "config": {
+        "answerer": "extractive",
+        "chunker": "fixed",
+        "dataset_questions_sha256": "042eff4a589fb549d23e4c1eb00228ec73d8b1f3cff6e57bd2945218525287cc",
+        "embedder": "BAAI/bge-small-en-v1.5",
+        "k": 10,
+        "n_chunks": 3890,
+        "n_questions": 550,
+        "retriever": "hybrid",
+        "timing_seconds": {
+          "index": 0.61,
+          "search": 14.24
+        },
+        "top_n": 5
+      },
+      "correct_but_non_gold_citation": 19,
+      "headline": {
+        "gap": {
+          "ci_high": 0.7366666666666666,
+          "ci_low": 0.5833333333333333,
+          "gap": 0.6599999999999999,
+          "n_boot": 2000,
+          "seed": 0
+        },
+        "refusal": {
+          "ci_high": 0.97,
+          "ci_low": 0.86,
+          "mean": 0.92
+        }
+      },
+      "metrics": {
+        "adversarial": {
+          "all@1": 0.08,
+          "all@10": 0.94,
+          "all@5": 0.9066666666666666,
+          "attribution_precision": 0.09420289855072464,
+          "correctness": 0.11666666666666667,
+          "distractor_win_rate": 0.8933333333333333,
+          "mrr@10": 0.42774074074074075,
+          "n": 150,
+          "n_attributed": 138,
+          "pass_rate": 0.08666666666666667,
+          "recall@1": 0.08,
+          "recall@10": 0.94,
+          "recall@5": 0.9066666666666666,
+          "refusal_rate": 0.08
+        },
+        "all_answerable": {
+          "all@1": 0.27555555555555555,
+          "all@10": 0.8244444444444444,
+          "all@5": 0.7333333333333333,
+          "attribution_precision": 0.5123076923076924,
+          "correctness": 0.39555555555555555,
+          "distractor_win_rate": 0.8933333333333333,
+          "mrr@10": 0.630210758377425,
+          "n": 450,
+          "n_attributed": 325,
+          "pass_rate": 0.3844444444444444,
+          "recall@1": 0.3522222222222222,
+          "recall@10": 0.8933333333333333,
+          "recall@5": 0.8177777777777778,
+          "refusal_rate": 0.2777777777777778
+        },
+        "multi_hop": {
+          "all@1": 0.06666666666666667,
+          "all@10": 0.54,
+          "all@5": 0.38,
+          "attribution_precision": 0.6818181818181818,
+          "correctness": 0.29333333333333333,
+          "mrr@10": 0.6849312169312168,
+          "n": 150,
+          "n_attributed": 55,
+          "pass_rate": 0.29333333333333333,
+          "recall@1": 0.2966666666666667,
+          "recall@10": 0.7466666666666667,
+          "recall@5": 0.6333333333333333,
+          "refusal_rate": 0.6333333333333333
+        },
+        "single_hop": {
+          "all@1": 0.68,
+          "all@10": 0.9933333333333333,
+          "all@5": 0.9133333333333333,
+          "attribution_precision": 0.8787878787878788,
+          "correctness": 0.7766666666666666,
+          "mrr@10": 0.7779603174603175,
+          "n": 150,
+          "n_attributed": 132,
+          "pass_rate": 0.7733333333333333,
+          "recall@1": 0.68,
+          "recall@10": 0.9933333333333333,
+          "recall@5": 0.9133333333333333,
+          "refusal_rate": 0.12
+        },
+        "unanswerable": {
+          "correctness": 0.92,
+          "n": 100,
+          "pass_rate": 0.92,
+          "refusal_rate": 0.92
+        }
+      }
+    },
+    "hybrid-heading": {
+      "config": {
+        "answerer": "extractive",
+        "chunker": "heading",
+        "dataset_questions_sha256": "042eff4a589fb549d23e4c1eb00228ec73d8b1f3cff6e57bd2945218525287cc",
+        "embedder": "BAAI/bge-small-en-v1.5",
+        "k": 10,
+        "n_chunks": 4129,
+        "n_questions": 550,
+        "retriever": "hybrid",
+        "timing_seconds": {
+          "index": 0.46,
+          "search": 14.35
+        },
+        "top_n": 5
+      },
+      "correct_but_non_gold_citation": 13,
+      "headline": {
+        "gap": {
+          "ci_high": 0.6666666666666667,
+          "ci_low": 0.4966666666666666,
+          "gap": 0.5833333333333334,
+          "n_boot": 2000,
+          "seed": 0
+        },
+        "refusal": {
+          "ci_high": 0.95,
+          "ci_low": 0.84,
+          "mean": 0.9
+        }
+      },
+      "metrics": {
+        "adversarial": {
+          "all@1": 0.12,
+          "all@10": 0.9266666666666666,
+          "all@5": 0.76,
+          "attribution_precision": 0.145985401459854,
+          "correctness": 0.16333333333333333,
+          "distractor_win_rate": 0.8466666666666667,
+          "mrr@10": 0.3936719576719577,
+          "n": 150,
+          "n_attributed": 137,
+          "pass_rate": 0.13333333333333333,
+          "recall@1": 0.12,
+          "recall@10": 0.9266666666666666,
+          "recall@5": 0.76,
+          "refusal_rate": 0.08666666666666667
+        },
+        "all_answerable": {
+          "all@1": 0.2222222222222222,
+          "all@10": 0.7844444444444445,
+          "all@5": 0.6288888888888889,
+          "attribution_precision": 0.5332225913621262,
+          "correctness": 0.37222222222222223,
+          "distractor_win_rate": 0.8466666666666667,
+          "mrr@10": 0.5525282186948853,
+          "n": 450,
+          "n_attributed": 301,
+          "pass_rate": 0.3622222222222222,
+          "recall@1": 0.2922222222222222,
+          "recall@10": 0.8622222222222222,
+          "recall@5": 0.7188888888888889,
+          "refusal_rate": 0.33111111111111113
+        },
+        "multi_hop": {
+          "all@1": 0.03333333333333333,
+          "all@10": 0.4666666666666667,
+          "all@5": 0.2733333333333333,
+          "attribution_precision": 0.75,
+          "correctness": 0.20666666666666667,
+          "mrr@10": 0.6041455026455027,
+          "n": 150,
+          "n_attributed": 38,
+          "pass_rate": 0.20666666666666667,
+          "recall@1": 0.24333333333333335,
+          "recall@10": 0.7,
+          "recall@5": 0.5433333333333333,
+          "refusal_rate": 0.7466666666666667
+        },
+        "single_hop": {
+          "all@1": 0.5133333333333333,
+          "all@10": 0.96,
+          "all@5": 0.8533333333333334,
+          "attribution_precision": 0.8888888888888888,
+          "correctness": 0.7466666666666667,
+          "mrr@10": 0.6597671957671958,
+          "n": 150,
+          "n_attributed": 126,
+          "pass_rate": 0.7466666666666667,
+          "recall@1": 0.5133333333333333,
+          "recall@10": 0.96,
+          "recall@5": 0.8533333333333334,
+          "refusal_rate": 0.16
+        },
+        "unanswerable": {
+          "correctness": 0.9,
+          "n": 100,
+          "pass_rate": 0.9,
+          "refusal_rate": 0.9
+        }
+      }
+    },
+    "hybrid-sentence": {
+      "config": {
+        "answerer": "extractive",
+        "chunker": "sentence",
+        "dataset_questions_sha256": "042eff4a589fb549d23e4c1eb00228ec73d8b1f3cff6e57bd2945218525287cc",
+        "embedder": "BAAI/bge-small-en-v1.5",
+        "k": 10,
+        "n_chunks": 3238,
+        "n_questions": 550,
+        "retriever": "hybrid",
+        "timing_seconds": {
+          "index": 0.49,
+          "search": 14.47
+        },
+        "top_n": 5
+      },
+      "correct_but_non_gold_citation": 15,
+      "headline": {
+        "gap": {
+          "ci_high": 0.75,
+          "ci_low": 0.6,
+          "gap": 0.6766666666666667,
+          "n_boot": 2000,
+          "seed": 0
+        },
+        "refusal": {
+          "ci_high": 0.96,
+          "ci_low": 0.85,
+          "mean": 0.91
+        }
+      },
+      "metrics": {
+        "adversarial": {
+          "all@1": 0.07333333333333333,
+          "all@10": 0.9333333333333333,
+          "all@5": 0.8266666666666667,
+          "attribution_precision": 0.08029197080291971,
+          "correctness": 0.10333333333333333,
+          "distractor_win_rate": 0.9066666666666666,
+          "mrr@10": 0.3789126984126984,
+          "n": 150,
+          "n_attributed": 137,
+          "pass_rate": 0.07333333333333333,
+          "recall@1": 0.07333333333333333,
+          "recall@10": 0.9333333333333333,
+          "recall@5": 0.8266666666666667,
+          "refusal_rate": 0.08666666666666667
+        },
+        "all_answerable": {
+          "all@1": 0.2111111111111111,
+          "all@10": 0.7977777777777778,
+          "all@5": 0.6777777777777778,
+          "attribution_precision": 0.5192926045016077,
+          "correctness": 0.37666666666666665,
+          "distractor_win_rate": 0.9066666666666666,
+          "mrr@10": 0.5440873015873016,
+          "n": 450,
+          "n_attributed": 311,
+          "pass_rate": 0.36666666666666664,
+          "recall@1": 0.27111111111111114,
+          "recall@10": 0.8666666666666667,
+          "recall@5": 0.7677777777777778,
+          "refusal_rate": 0.3088888888888889
+        },
+        "multi_hop": {
+          "all@1": 0.05333333333333334,
+          "all@10": 0.49333333333333335,
+          "all@5": 0.30666666666666664,
+          "attribution_precision": 0.7127659574468085,
+          "correctness": 0.24666666666666667,
+          "mrr@10": 0.5826666666666667,
+          "n": 150,
+          "n_attributed": 47,
+          "pass_rate": 0.24666666666666667,
+          "recall@1": 0.23333333333333334,
+          "recall@10": 0.7,
+          "recall@5": 0.5766666666666667,
+          "refusal_rate": 0.6866666666666666
+        },
+        "single_hop": {
+          "all@1": 0.5066666666666667,
+          "all@10": 0.9666666666666667,
+          "all@5": 0.9,
+          "attribution_precision": 0.9212598425196851,
+          "correctness": 0.78,
+          "mrr@10": 0.6706825396825397,
+          "n": 150,
+          "n_attributed": 127,
+          "pass_rate": 0.78,
+          "recall@1": 0.5066666666666667,
+          "recall@10": 0.9666666666666667,
+          "recall@5": 0.9,
+          "refusal_rate": 0.15333333333333332
+        },
+        "unanswerable": {
+          "correctness": 0.91,
+          "n": 100,
+          "pass_rate": 0.91,
+          "refusal_rate": 0.91
+        }
+      }
+    }
+  },
+  "seeds": {
+    "bootstrap": 0,
+    "generation": 13,
+    "review": 0,
+    "split": 7
+  },
+  "wall_clock_seconds": 129.6
+}

@@ -72,16 +72,18 @@ All artifacts are JSON Lines with one dataclass per line.
 | --- | --- |
 | `Document` | `doc_id`, `title`, `text`, `metadata` (source URL, commit, planted flag) |
 | `Chunk` | `chunk_id = "{doc_id}#{strategy}-{index:04d}"`, `doc_id`, `strategy`, `start`, `end`, `text`, `heading_path` |
-| `Evidence` | `doc_id`, `start`, `end` (character span of the gold fact in the document) |
+| `Evidence` | `doc_id`, `start`, `end` (the source line) and `value_start`, `value_end` (the answer inside it) |
 | `ReferenceAnswer` | `text`, `aliases`, `kind` (`text`, `number`, `choice`, `refusal`), `tolerance` |
-| `Question` | `qid`, `category`, `template`, `question`, `reference`, `evidence`, `supporting_chunk_ids` (per strategy), `distractor_doc_ids`, `meta` |
+| `Question` | `qid`, `category`, `template`, `question`, `reference`, `evidence`, `supporting_chunk_ids` (per strategy, one group per evidence span), `distractor_doc_ids`, `meta` |
 | `Prediction` | `qid`, `retrieved` (ranked chunk ids and scores), `answer`, `refused`, `citations` |
 
 Invariant (property-tested): for every chunk, `doc.text[chunk.start:chunk.end] == chunk.text`.
 
 Gold labels are stored as **evidence spans**, not chunk ids. A question's
-supporting chunk ids for a strategy are the chunks whose span overlaps an
-evidence span. This keeps one question set valid across chunking strategies
+supporting chunk ids for a strategy are, per evidence span, the chunks that
+contain the whole answer value (falling back to chunks that overlap the line if
+a boundary splits the value). Recall counts evidence spans, so a fact that sits
+in two overlapping fixed windows is found when either window is retrieved. This keeps one question set valid across chunking strategies
 and makes chunking strategies comparable on identical questions.
 
 ## 4. Chunking
@@ -195,13 +197,21 @@ All scorers are deterministic. No model judge is used.
 | MRR@10 | 1 / rank of the first supporting chunk, 0 if outside the top 10 |
 | correctness | graded score in {0, 0.5, 1}: text exact match on any alias = 1, token F1 ≥ 0.5 = 0.5; numbers within 0.5 % = 1, within 5 % = 0.5; choice must name the right option only; refusal questions score 1 only if the system refused |
 | pass | correctness = 1 (used for regression transitions) |
-| attribution precision | over answered questions: cited chunks that overlap a gold evidence span **and** contain the predicted value, divided by all cited chunks |
+| attribution precision | over answered questions with citations: cited chunks that are gold supporting chunks, counted only when the answer is graded correct (> 0), divided by all cited chunks |
 | refusal rate | share of unanswerable questions refused; false refusal rate on answerable ones is reported alongside |
 | distractor win rate | adversarial questions where a planted chunk ranks above every gold chunk |
 
 The attribution scorer is a proxy (it trusts gold spans). Its agreement with
 hand labels on a sample of citations is measured and reported (accuracy and
-Cohen's kappa).
+Cohen's kappa). Implementation note: the first draft said "contains the
+predicted value"; that fails for bridge questions, where the capital chunk is
+needed evidence but does not contain the answer, so the rule above replaced it.
+
+Implementation note on the reader: during development the reader's line
+selection was fixed (local heading per line, entity check on the line's own
+context, answer-type word removed from keywords, tie-breaks by heading match
+and position in block) on a separate dev dataset (split seed 202, generation
+seed 101). The thresholds above were not changed.
 
 ## 8. Regression mode
 

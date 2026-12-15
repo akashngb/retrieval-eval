@@ -6,7 +6,7 @@ Seeds: split 7, generation 13, bootstrap 0. Answerer: extractive baseline, top 5
 **Headline (chunker = heading).** Gap = single-hop correctness minus adversarial-distractor correctness; 95 % percentile-bootstrap intervals.
 
 | retriever | single-hop | adversarial | gap [95% CI] | distractor wins | unanswerable refusal [95% CI] | false refusal (answerable) |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | bm25 | 0.560 | 0.097 | 0.463 [0.377, 0.550] | 0.893 | 0.890 [0.820, 0.950] | 0.440 |
 | dense | 0.853 | 0.190 | 0.663 [0.583, 0.740] | 0.787 | 0.940 [0.890, 0.980] | 0.313 |
 | hybrid | 0.747 | 0.163 | 0.583 [0.497, 0.667] | 0.847 | 0.900 [0.840, 0.950] | 0.331 |

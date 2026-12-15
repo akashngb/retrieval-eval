@@ -225,7 +225,7 @@
         "n_questions": 550,
         "retriever": "bm25",
         "timing_seconds": {
-          "index": 0.41,
+          "index": 0.55,
           "search": 0.06
         },
         "top_n": 5
@@ -327,7 +327,7 @@
         "n_questions": 550,
         "retriever": "bm25",
         "timing_seconds": {
-          "index": 0.34,
+          "index": 0.35,
           "search": 0.06
         },
         "top_n": 5
@@ -429,7 +429,7 @@
         "n_questions": 550,
         "retriever": "bm25",
         "timing_seconds": {
-          "index": 0.3,
+          "index": 0.31,
           "search": 0.05
         },
         "top_n": 5
@@ -531,8 +531,8 @@
         "n_questions": 550,
         "retriever": "dense",
         "timing_seconds": {
-          "index": 0.33,
-          "search": 13.96
+          "index": 0.36,
+          "search": 14.33
         },
         "top_n": 5
       },
@@ -633,8 +633,8 @@
         "n_questions": 550,
         "retriever": "dense",
         "timing_seconds": {
-          "index": 0.09,
-          "search": 13.84
+          "index": 0.13,
+          "search": 14.31
         },
         "top_n": 5
       },
@@ -735,8 +735,8 @@
         "n_questions": 550,
         "retriever": "dense",
         "timing_seconds": {
-          "index": 0.09,
-          "search": 14.17
+          "index": 0.11,
+          "search": 14.46
         },
         "top_n": 5
       },
@@ -837,8 +837,8 @@
         "n_questions": 550,
         "retriever": "hybrid",
         "timing_seconds": {
-          "index": 0.61,
-          "search": 14.24
+          "index": 0.68,
+          "search": 14.4
         },
         "top_n": 5
       },
@@ -939,8 +939,8 @@
         "n_questions": 550,
         "retriever": "hybrid",
         "timing_seconds": {
-          "index": 0.46,
-          "search": 14.35
+          "index": 0.56,
+          "search": 14.19
         },
         "top_n": 5
       },
@@ -1041,8 +1041,8 @@
         "n_questions": 550,
         "retriever": "hybrid",
         "timing_seconds": {
-          "index": 0.49,
-          "search": 14.47
+          "index": 0.56,
+          "search": 14.83
         },
         "top_n": 5
       },
@@ -1139,5 +1139,5 @@
     "review": 0,
     "split": 7
   },
-  "wall_clock_seconds": 129.6
+  "wall_clock_seconds": 132.3
 }

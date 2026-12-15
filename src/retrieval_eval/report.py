@@ -100,9 +100,10 @@ def headline_table(results: Sequence[RunResult], seed: int = 0) -> list[list[str
     return rows
 
 
-def to_markdown_table(rows: list[list[str]]) -> str:
+def to_markdown_table(rows: list[list[str]], left: int = 2) -> str:
+    """Render rows as a Markdown table; the first `left` columns are left-aligned."""
     head, *body = rows
-    align = ["---" if i < 2 else "---:" for i in range(len(head))]
+    align = ["---" if i < left else "---:" for i in range(len(head))]
     out = ["| " + " | ".join(head) + " |", "| " + " | ".join(align) + " |"]
     out += ["| " + " | ".join(r) + " |" for r in body]
     return "\n".join(out)

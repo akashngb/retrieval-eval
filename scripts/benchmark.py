@@ -170,7 +170,7 @@ def results_markdown(
                 fmt(r.metrics["all_answerable"]["refusal_rate"]),
             ]
         )
-    lines += [to_markdown_table(rows), ""]
+    lines += [to_markdown_table(rows, left=1), ""]
 
     lines += ["**Retrieval and answers by category** (all runs):", ""]
     rows = [

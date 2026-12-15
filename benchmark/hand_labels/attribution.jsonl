@@ -1,0 +1,60 @@
+{"chunk_id": "fb-tu#heading-0007", "labeller": "Claude Code (agent), not a human annotator", "note": "Turkish river length, not Iran's coastline", "qid": "sh-coastline-fb-ir", "supports": false}
+{"chunk_id": "fb-sg#heading-0014", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-government_type-fb-sg", "supports": true}
+{"chunk_id": "fb-am#heading-0009", "labeller": "Claude Code (agent), not a human annotator", "note": "sentence about population distribution; no capital stated as answer", "qid": "adv-capital-fb-am", "supports": false}
+{"chunk_id": "fb-cs#heading-0007", "labeller": "Claude Code (agent), not a human annotator", "note": "1963 is an eruption year", "qid": "mh-bridge-area-fb-cs", "supports": false}
+{"chunk_id": "fb-mj#heading-0010", "labeller": "Claude Code (agent), not a human annotator", "note": "drinking-water percentage", "qid": "sh-population-fb-mj", "supports": false}
+{"chunk_id": "fb-jm#heading-0008", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-median_age-fb-jm", "supports": true}
+{"chunk_id": "fb-gm#heading-0014", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-government_type-fb-gm", "supports": true}
+{"chunk_id": "fb-so#heading-0011", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "mh-compare-median_age-fb-so-fb-zi", "supports": true}
+{"chunk_id": "fb-cg#heading-0026", "labeller": "Claude Code (agent), not a human annotator", "note": "suffrage age, not median age", "qid": "sh-median_age-fb-cg", "supports": false}
+{"chunk_id": "fb-cu#heading-0016", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-capital-fb-cu", "supports": true}
+{"chunk_id": "planted-120#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity (Greater Solomon Islands)", "qid": "adv-median_age-fb-bp", "supports": false}
+{"chunk_id": "fb-bh#heading-0010", "labeller": "Claude Code (agent), not a human annotator", "note": "percentage living in Belize City", "qid": "sh-population-fb-bh", "supports": false}
+{"chunk_id": "planted-074#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity (Lesser Sierra Leone)", "qid": "adv-government_type-fb-sl", "supports": false}
+{"chunk_id": "fb-ym#heading-0008", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "mh-compare-area-fb-ym-fb-uz", "supports": true}
+{"chunk_id": "fb-us#heading-0019", "labeller": "Claude Code (agent), not a human annotator", "note": "geography note, no population figure", "qid": "sh-population-fb-us", "supports": false}
+{"chunk_id": "planted-051#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-coastline-fb-pe", "supports": false}
+{"chunk_id": "planted-141#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-population-fb-gg", "supports": false}
+{"chunk_id": "planted-078#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-highest_point-fb-am", "supports": false}
+{"chunk_id": "fb-to#heading-0016", "labeller": "Claude Code (agent), not a human annotator", "note": "answer happens to be right, but the passage is Togo's suffrage age", "qid": "mh-compare-median_age-fb-to-fb-sz", "supports": false}
+{"chunk_id": "planted-053#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-coastline-fb-sl", "supports": false}
+{"chunk_id": "planted-040#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-coastline-fb-ao", "supports": false}
+{"chunk_id": "fb-en#heading-0002", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-area-fb-en", "supports": true}
+{"chunk_id": "planted-129#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-median_age-fb-tp", "supports": false}
+{"chunk_id": "fb-uz#heading-0004", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "mh-compare-area-fb-ym-fb-uz", "supports": true}
+{"chunk_id": "fb-bx#heading-0010", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "adv-capital-fb-bx", "supports": true}
+{"chunk_id": "planted-093#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-highest_point-fb-tu", "supports": false}
+{"chunk_id": "fb-gm#heading-0006", "labeller": "Claude Code (agent), not a human annotator", "note": "Lake Constance area in Germany's profile; Austria is not in the corpus", "qid": "un-area-fb-au", "supports": false}
+{"chunk_id": "planted-083#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-highest_point-fb-cb", "supports": false}
+{"chunk_id": "fb-zi#heading-0011", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "mh-compare-median_age-fb-so-fb-zi", "supports": true}
+{"chunk_id": "fb-it#heading-0010", "labeller": "Claude Code (agent), not a human annotator", "note": "answer is wrong (Italy is larger) and the passage has no total population", "qid": "mh-compare-population-fb-sw-fb-it", "supports": false}
+{"chunk_id": "fb-ve#heading-0007", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-highest_point-fb-ve", "supports": true}
+{"chunk_id": "planted-055#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-coastline-fb-tu", "supports": false}
+{"chunk_id": "fb-cm#heading-0004", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "mh-compare-area-fb-my-fb-cm", "supports": true}
+{"chunk_id": "planted-131#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-median_age-fb-up", "supports": false}
+{"chunk_id": "planted-122#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-median_age-fb-cb", "supports": false}
+{"chunk_id": "fb-bc#heading-0005", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-highest_point-fb-bc", "supports": true}
+{"chunk_id": "fb-cs#heading-0007", "labeller": "Claude Code (agent), not a human annotator", "note": "1963 is an eruption year", "qid": "mh-bridge-coastline-fb-cs", "supports": false}
+{"chunk_id": "planted-069#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-government_type-fb-ml", "supports": false}
+{"chunk_id": "planted-015#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-area-fb-sl", "supports": false}
+{"chunk_id": "fb-fr#heading-0020", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-government_type-fb-fr", "supports": true}
+{"chunk_id": "fb-wz#heading-0004", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-highest_point-fb-wz", "supports": true}
+{"chunk_id": "fb-ly#heading-0007", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "mh-compare-area-fb-ic-fb-ly", "supports": true}
+{"chunk_id": "fb-wa#heading-0005", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-highest_point-fb-wa", "supports": true}
+{"chunk_id": "planted-003#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-area-fb-bo", "supports": false}
+{"chunk_id": "planted-024#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity; extracted text is an etymology", "qid": "adv-capital-fb-bo", "supports": false}
+{"chunk_id": "fb-da#heading-0011", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-capital-fb-da", "supports": true}
+{"chunk_id": "fb-mi#heading-0006", "labeller": "Claude Code (agent), not a human annotator", "note": "Malawi's lowest point; Mozambique is not in the corpus", "qid": "un-highest_point-fb-mz", "supports": false}
+{"chunk_id": "planted-110#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-internet_code-fb-pp", "supports": false}
+{"chunk_id": "fb-bu#heading-0014", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-capital-fb-bu", "supports": true}
+{"chunk_id": "fb-la#heading-0014", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-government_type-fb-la", "supports": true}
+{"chunk_id": "fb-ym#heading-0008", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-coastline-fb-ym", "supports": true}
+{"chunk_id": "fb-hr#heading-0004", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-area-fb-hr", "supports": true}
+{"chunk_id": "fb-uz#heading-0009", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "mh-compare-median_age-fb-uz-fb-cm", "supports": true}
+{"chunk_id": "planted-000#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-area-fb-ac", "supports": false}
+{"chunk_id": "fb-rw#heading-0009", "labeller": "Claude Code (agent), not a human annotator", "note": "Nile length in Rwanda's profile; Egypt is not in the corpus", "qid": "un-coastline-fb-eg", "supports": false}
+{"chunk_id": "fb-ch#heading-0025", "labeller": "Claude Code (agent), not a human annotator", "note": "a year inside a policy note", "qid": "adv-population-fb-ch", "supports": false}
+{"chunk_id": "fb-gh#heading-0007", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-highest_point-fb-gh", "supports": true}
+{"chunk_id": "planted-088#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-highest_point-fb-ml", "supports": false}
+{"chunk_id": "planted-065#heading-0001", "labeller": "Claude Code (agent), not a human annotator", "note": "planted near-miss entity", "qid": "adv-government_type-fb-gg", "supports": false}
+{"chunk_id": "fb-ja#heading-0016", "labeller": "Claude Code (agent), not a human annotator", "note": "passage states the fact for the right entity", "qid": "sh-capital-fb-ja", "supports": true}

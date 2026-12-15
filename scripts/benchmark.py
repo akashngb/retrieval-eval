@@ -110,6 +110,17 @@ def hand_labels(work: Path) -> dict[str, Any]:
     return out
 
 
+def blind_spot(r: RunResult) -> int:
+    """Answers graded correct whose citations include a non-gold chunk.
+
+    The attribution scorer marks those citations unsupported even when the chunk may
+    state the fact, so this counts the cases where it can under-credit.
+    """
+    return sum(
+        1 for s in r.scores if s.correctness > 0 and s.attribution is not None and s.attribution < 1
+    )
+
+
 def results_markdown(
     corpus: dict[str, Any],
     dataset: dict[str, Any],
@@ -196,7 +207,10 @@ def results_markdown(
         lines.append(
             f"**Attribution scorer vs hand labels** ({at['n']} citations from "
             f"`{ATTRIBUTION_RUN}`): "
-            f"accuracy {at['accuracy']:.3f}, Cohen's κ {at['cohen_kappa']:.3f}."
+            f"accuracy {at['accuracy']:.3f}, Cohen's κ {at['cohen_kappa']:.3f}. "
+            "Correct answers citing a non-gold chunk (where the scorer may under-credit): "
+            + ", ".join(f"{r.name} {blind_spot(r)}" for r in headline_runs)
+            + "."
         )
     return "\n".join(lines) + "\n"
 
@@ -255,6 +269,7 @@ def main() -> int:
                     "config": read_json(a.work / "runs" / r.name / "config.json"),
                     "metrics": r.metrics,
                     "headline": r.headline(BOOTSTRAP_SEED),
+                    "correct_but_non_gold_citation": blind_spot(r),
                 }
                 for r in results
             },

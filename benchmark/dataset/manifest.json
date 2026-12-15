@@ -1,0 +1,25 @@
+{
+  "config": {
+    "adversarial_pool_fraction": 0.3,
+    "min_comparison_gap": 0.05,
+    "n_adversarial": 150,
+    "n_multi_hop": 150,
+    "n_single_hop": 150,
+    "n_unanswerable": 100,
+    "seed": 13
+  },
+  "corpus_docs_sha256": "d3d491250286f07d5e915213c4a60c3e30720e0268055cb9199e7c04d4f9cdd0",
+  "generator": "TemplateGenerator",
+  "n_planted_docs": 150,
+  "n_questions": 550,
+  "questions_sha256": "042eff4a589fb549d23e4c1eb00228ec73d8b1f3cff6e57bd2945218525287cc",
+  "stats": {
+    "category:adversarial": 150,
+    "category:multi_hop": 150,
+    "category:single_hop": 150,
+    "category:unanswerable": 100,
+    "dropped:bridge_ambiguous_capital": 1,
+    "dropped:comparison_too_close": 5,
+    "dropped:unanswerable_value_in_corpus": 38
+  }
+}

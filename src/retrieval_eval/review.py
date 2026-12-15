@@ -116,7 +116,9 @@ def attribution_sheet(
         "",
         f"Run `{run_dir.name}`, seed {seed}. Label `supports: true` when the cited passage, read",
         'on its own, states the claim "the answer to Q is A" for the entity the question asks',
-        "about. Do not use outside knowledge.",
+        "about. For comparison and bridge questions no single passage can state the whole claim:",
+        "label `true` when the passage correctly states one of the facts the (correct) answer",
+        "depends on, for the right entity. Do not use outside knowledge.",
         "",
     ]
     for qid, cid in sample:

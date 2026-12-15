@@ -1,0 +1,40 @@
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "sh-internet_code-fb-ei", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "sh-internet_code-fb-sp", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "sh-area-fb-kr", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "sh-government_type-fb-ic", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "sh-median_age-fb-tt", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "sh-median_age-fb-mx", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid; paraphrase does not share words with the field name", "qid": "sh-internet_code-fb-ku", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid; template wording 'Which is the highest point of' is slightly awkward", "qid": "sh-highest_point-fb-bc", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "sh-median_age-fb-iv", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "sh-highest_point-fb-ve", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid; the two estimates are from different years (2024 vs 2025) but the gap is large", "qid": "mh-compare-population-fb-wa-fb-mj", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "mh-bridge-median_age-fb-be", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "mh-compare-median_age-fb-tv-fb-sw", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "mh-bridge-highest_point-fb-bt", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "mh-bridge-population-fb-sz", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "mh-bridge-government_type-fb-br", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "mh-bridge-median_age-fb-ym", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "mh-compare-population-fb-ez-fb-da", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid; reference keeps the source wording 'Fako on Mont Cameroun'", "qid": "mh-bridge-highest_point-fb-cm", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "mh-compare-area-fb-ei-fb-sp", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "un-area-fb-ns", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid; Nigeria is in the corpus, which makes this a natural near miss", "qid": "un-population-fb-ng", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "un-area-fb-lg", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid; Democratic Republic of the Congo is in the corpus, a natural near miss", "qid": "un-population-fb-cf", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "un-coastline-fb-tz", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "un-internet_code-fb-eg", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "un-internet_code-fb-ro", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "un-highest_point-fb-eg", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "un-highest_point-fb-qa", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "un-coastline-fb-pm", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "adv-coastline-fb-pl", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid; 'Georgia' could also mean the US state, but the corpus only has the country", "qid": "adv-population-fb-gg", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "adv-median_age-fb-cb", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "adv-internet_code-fb-up", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "adv-population-fb-ag", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "adv-government_type-fb-lo", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "adv-area-fb-sl", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "adv-population-fb-ec", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid", "qid": "adv-area-fb-bo", "valid": true}
+{"labeller": "Claude Code (agent), not a human annotator", "note": "valid; planted block copies another country's full capital entry (Dublin), implausible but clearly about a different entity", "qid": "adv-capital-fb-ao", "valid": true}

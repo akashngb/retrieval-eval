@@ -1,0 +1,121 @@
+{
+ "Introduction": {
+  "Background": {
+   "text": "Indigenous groups inhabited central and southern Chile for several thousand years, living in mixed pastoralist and settled communities. The Inca then ruled the north of the country for nearly a century prior to the arrival of the Spanish in the 16th century. In 1541, the Spanish established the Captaincy General of Chile, which lasted until Chile declared its independence in 1810. The subsequent struggle with the Spanish became tied to other South American independence conflicts, with a decisive victory not being achieved until 1818. In the War of the Pacific (1879-83), Chile defeated Peru and Bolivia to win its current northernmost regions. By the 1880s, the Chilean central government cemented its control over the central and southern regions inhabited by Mapuche Indigenous peoples. Between 1891 and 1973, a series of elected governments succeeded each other until the Marxist government of Salvador ALLENDE was overthrown in 1973 in a military coup led by General Augusto PINOCHET, who ruled until a democratically elected president was inaugurated in 1990. Economic reforms that were maintained consistently since the 1980s contributed to steady growth, reduced poverty rates by over half, and helped secure the country's commitment to democratic and representative government. Chile has increasingly assumed regional and international leadership roles befitting its status as a stable, democratic nation."
+  }
+ },
+ "Geography": {
+  "Location": {
+   "text": "Southern South America, bordering the South Pacific Ocean, between Argentina and Peru"
+  },
+  "Area": {
+   "total ": {
+    "text": "756,102 sq km"
+   },
+   "land": {
+    "text": "743,812 sq km"
+   },
+   "water": {
+    "text": "12,290 sq km"
+   },
+   "note": "<strong>note:</strong> includes Easter Island (Isla de Pascua) and Isla Sala y Gomez"
+  },
+  "Coastline": {
+   "text": "6,435 km"
+  },
+  "Elevation": {
+   "highest point": {
+    "text": "Nevado Ojos del Salado 6,893 m (highest volcano in the world)"
+   },
+   "lowest point": {
+    "text": "Pacific Ocean 0 m"
+   },
+   "mean elevation": {
+    "text": "1,871 m"
+   }
+  },
+  "Climate": {
+   "text": "temperate; desert in north; Mediterranean in central region; cool and damp in south"
+  }
+ },
+ "People and Society": {
+  "Population": {
+   "total": {
+    "text": "19,091,343 (2025 est.)"
+   },
+   "male": {
+    "text": "9,379,883"
+   },
+   "female": {
+    "text": "9,711,460"
+   }
+  },
+  "Median age": {
+   "total": {
+    "text": "38.9 years (2025 est.)"
+   },
+   "male": {
+    "text": "35.8 years"
+   },
+   "female": {
+    "text": "38.2 years"
+   }
+  },
+  "Languages": {
+   "Languages": {
+    "text": "Spanish 99.5% (official), English 10.2%, Indigenous 1% (includes Mapudungun, Aymara, Quechua, Rapa Nui), other 2.3%, unspecified 0.2%&nbsp; (2012 est.)"
+   },
+   "major-language sample(s)": {
+    "text": "<br>La Libreta Informativa del Mundo, la fuente indispensable de información básica. (Spanish)<br><br>The World Factbook, the indispensable source for basic information."
+   },
+   "note": "<strong>note:</strong> shares sum to more than 100% because some respondents gave more than one answer on the census"
+  }
+ },
+ "Government": {
+  "Country name": {
+   "conventional long form": {
+    "text": "Republic of Chile"
+   },
+   "conventional short form": {
+    "text": "Chile"
+   },
+   "local long form": {
+    "text": "Rep&uacute;blica de Chile"
+   },
+   "local short form": {
+    "text": "Chile"
+   },
+   "etymology": {
+    "text": "derivation of the name is unclear; it may come from a local word meaning either \"land's end\" or \"cold,\" or a local word that was confused with the Mexican Spanish word <em>chili</em>, meaning a chili pepper, in reference to the area's shape"
+   }
+  },
+  "Government type": {
+   "text": "presidential republic"
+  },
+  "Capital": {
+   "name": {
+    "text": "Santiago; note - Valparaiso is the seat of the national legislature"
+   },
+   "geographic coordinates": {
+    "text": "33 27 S, 70 40 W"
+   },
+   "time difference": {
+    "text": "UTC-3 (2 hours ahead of Washington, DC, during Standard Time)"
+   },
+   "daylight saving time": {
+    "text": "+1hr, begins second Sunday in August; ends second Sunday in May; note - Punta Arenas observes DST throughout the year"
+   },
+   "time zone note": {
+    "text": "Chile has three time zones: the continental portion at UTC-3; the southern Aysén and Magallanes regions, which do not use daylight savings time and remain at UTC-3 year-round; and Easter Island at UTC-5<strong><br></strong>"
+   },
+   "etymology": {
+    "text": "Santiago is named after Saint James, the patron saint of Spain (Santo Iago in Spanish); Valparaiso derives from the Spanish words <em>valle </em>(valley) and <em>paraíso </em>(paradise)"
+   }
+  }
+ },
+ "Communications": {
+  "Internet country code": {
+   "text": ".cl"
+  }
+ }
+}

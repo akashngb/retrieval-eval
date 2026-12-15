@@ -1,0 +1,119 @@
+{
+ "Introduction": {
+  "Background": {
+   "text": "As Europe's largest economy and second most-populous nation (after Russia), Germany is a key member of the continent's economic, political, and defense organizations. European power struggles immersed Germany in two devastating world wars in the first half of the 20th century and left the country occupied by the victorious Allied powers of the US, UK, France, and the Soviet Union in 1945. With the advent of the Cold War, two German states were formed in 1949: the western Federal Republic of Germany (FRG) and the eastern German Democratic Republic (GDR). The democratic FRG embedded itself in key western economic and security organizations, including the EC (now the EU) and NATO, while the communist GDR was on the front line of the Soviet-led Warsaw Pact. The decline of the Soviet Union and the end of the Cold War allowed German reunification to occur in 1990. Since then, Germany has expended considerable funds to bring eastern productivity and wages up to western standards. In January 1999, Germany and 10 other EU countries introduced a common European exchange currency, the euro."
+  }
+ },
+ "Geography": {
+  "Location": {
+   "text": "Central Europe, bordering the Baltic Sea and the North Sea, between the Netherlands and Poland, south of Denmark"
+  },
+  "Area": {
+   "total ": {
+    "text": "357,022 sq km"
+   },
+   "land": {
+    "text": "348,672 sq km"
+   },
+   "water": {
+    "text": "8,350 sq km"
+   }
+  },
+  "Coastline": {
+   "text": "2,389 km"
+  },
+  "Elevation": {
+   "highest point": {
+    "text": "Zugspitze 2,963 m"
+   },
+   "lowest point": {
+    "text": "Neuendorf bei Wilster -3.5 m"
+   },
+   "mean elevation": {
+    "text": "263 m"
+   }
+  },
+  "Climate": {
+   "text": "temperate and marine; cool, cloudy, wet winters and summers; occasional warm mountain (foehn) wind"
+  }
+ },
+ "People and Society": {
+  "Population": {
+   "total": {
+    "text": "84,012,284 (2025 est.)"
+   },
+   "male": {
+    "text": "41,517,301"
+   },
+   "female": {
+    "text": "42,494,983"
+   }
+  },
+  "Median age": {
+   "total": {
+    "text": "46.9 years (2025 est.)"
+   },
+   "male": {
+    "text": "45.5 years"
+   },
+   "female": {
+    "text": "48.3 years"
+   }
+  },
+  "Languages": {
+   "Languages": {
+    "text": "German (official); note - Danish, Frisian, Sorbian, and Romani are official minority languages; Low German, Danish, North Frisian, Sater Frisian, Lower Sorbian, Upper Sorbian, and Romani are recognized as regional languages"
+   },
+   "major-language sample(s)": {
+    "text": "<br>Das World Factbook, die unverzichtbare Quelle für grundlegende Informationen. (German)<br><br>The World Factbook, the indispensable source for basic information."
+   }
+  }
+ },
+ "Government": {
+  "Country name": {
+   "conventional long form": {
+    "text": "Federal Republic of Germany"
+   },
+   "conventional short form": {
+    "text": "Germany"
+   },
+   "local long form": {
+    "text": "Bundesrepublik Deutschland"
+   },
+   "local short form": {
+    "text": "Deutschland"
+   },
+   "former": {
+    "text": "German Reich"
+   },
+   "etymology": {
+    "text": "the origin of the name is unclear; it may come from Celtic words meaning \"neighboring people,\" or it may derive from Germanic words meaning either \"spear man\" or \"head man;\" the native designation \"Deutsch\" comes from the Old High German \"diutisc\" meaning \"national\""
+   }
+  },
+  "Government type": {
+   "text": "federal parliamentary republic"
+  },
+  "Capital": {
+   "name": {
+    "text": "Berlin"
+   },
+   "geographic coordinates": {
+    "text": "52 31 N, 13 24 E"
+   },
+   "time difference": {
+    "text": "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)"
+   },
+   "daylight saving time": {
+    "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
+   },
+   "etymology": {
+    "text": "the origin of the name is unclear but may be related to the Old Slavic (Polabian) word <em>berl </em>or <em>birl</em>, meaning \"swamp\" and referring to the original settlement site by the Spree River"
+   }
+  }
+ },
+ "Communications": {
+  "Internet country code": {
+   "text": ".de"
+  }
+ }
+}

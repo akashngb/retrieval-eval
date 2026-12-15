@@ -1,0 +1,111 @@
+{
+ "Introduction": {
+  "Background": {
+   "text": "Many of Burkina Faso’s ethnic groups arrived in the region between the 12th and 15th centuries. The Gurma and Mossi peoples established several of the largest kingdoms in the area and used horse-mounted warriors in military campaigns. Of the various Mossi kingdoms, the most powerful were Ouagadougou and Yatenga. In the late 19th century, European states competed for control of the region. France eventually conquered the area and established it as a French protectorate. <br><br>The country achieved independence from France in 1960 and changed its name to Burkina Faso in 1984. Repeated military coups were common in the country’s first few decades. In 1987 Blaise COMPAORE deposed the president, established a government, and ruled for 27 years. In 2014, COMPAORE resigned after protests against his repeated efforts to amend the constitution's two-term presidential limit. An interim administration led a year-long transition, organizing presidential and legislative elections. In 2015, Roch Marc Christian KABORE was elected president, and he was reelected in 2020. In 2022, the military conducted two takeovers: In January, army colonel Paul Henri DAMIBA overthrew KABORE in a coup d'etat, and then in September, army captain Ibrahim TRAORE deposed DAMIBA and declared himself transition president. The transition government planned to hold elections by July 2024, but they may be delayed due to security concerns.<br><br>Terrorist groups -- including groups affiliated with Al-Qa’ida and the Islamic State -- began attacks in the country in 2016 and conducted attacks in the capital in 2016, 2017, and 2018. By early 2023, insecurity in Burkina Faso had displaced more than 2 million people and led to significant jumps in humanitarian needs and food insecurity. In addition to terrorism, the country faces a myriad of problems including high population growth, recurring drought, pervasive and perennial food insecurity, and limited natural resources. It is one of the world’s poorest countries."
+  }
+ },
+ "Geography": {
+  "Location": {
+   "text": "Western Africa, north of Ghana"
+  },
+  "Area": {
+   "total ": {
+    "text": "274,200 sq km"
+   },
+   "land": {
+    "text": "273,800 sq km"
+   },
+   "water": {
+    "text": "400 sq km"
+   }
+  },
+  "Coastline": {
+   "text": "0 km (landlocked)"
+  },
+  "Elevation": {
+   "highest point": {
+    "text": "Tena Kourou 749 m"
+   },
+   "lowest point": {
+    "text": "Mouhoun (Black Volta) River 200 m"
+   },
+   "mean elevation": {
+    "text": "297 m"
+   }
+  },
+  "Climate": {
+   "text": "three climate zones including a hot tropical savanna with a short rainy season in the southern half, a tropical hot semi-arid steppe climate typical of the Sahel region in the northern half, and small area of hot desert in the very north of the country bordering the Sahara Desert"
+  }
+ },
+ "People and Society": {
+  "Population": {
+   "total": {
+    "text": "23,490,300 (2025 est.)"
+   },
+   "male": {
+    "text": "11,529,979"
+   },
+   "female": {
+    "text": "11,960,321"
+   }
+  },
+  "Median age": {
+   "total": {
+    "text": "19 years (2025 est.)"
+   },
+   "male": {
+    "text": "17.9 years"
+   },
+   "female": {
+    "text": "19.5 years"
+   }
+  },
+  "Languages": {
+   "text": "Mossi 52.9%, Fula 7.8%, Gourmantche 6.8%, Dyula 5.7%, Bissa 3.3%, Gurunsi 3.2%, French (official) 2.2%, Bwamu 2%, Dagara 2%, San 1.7%, Marka 1.6%, Bobo 1.5%, Senufo 1.5%, Lobi 1.2%, other 6.6% (2019 est.)"
+  }
+ },
+ "Government": {
+  "Country name": {
+   "conventional long form": {
+    "text": "none"
+   },
+   "conventional short form": {
+    "text": "Burkina Faso"
+   },
+   "local long form": {
+    "text": "none"
+   },
+   "local short form": {
+    "text": "Burkina Faso"
+   },
+   "former": {
+    "text": "Upper Volta, Republic of Upper Volta"
+   },
+   "etymology": {
+    "text": "name translates as \"Land of the Worthy Men,\" from the Dyula words <em>burkina</em>, or \"worthy,\" and <em>faso</em>, which means \"land\" or literally \"father village,\" from <em>fa</em>, or \"father,\" and <em>so</em>, or \"village\""
+   }
+  },
+  "Government type": {
+   "text": "presidential republic"
+  },
+  "Capital": {
+   "name": {
+    "text": "Ouagadougou"
+   },
+   "geographic coordinates": {
+    "text": "12 22 N, 1 31 W"
+   },
+   "time difference": {
+    "text": "UTC 0 (5 hours ahead of Washington, DC, during Standard Time)"
+   },
+   "etymology": {
+    "text": "Ouagadougou is a Francophone spelling of the native name \"Wogodogo,\" which may come from the personal name \"Waga\" or \"Woga\" and the Dyula word \"dugu,\" meaning \"village\""
+   }
+  }
+ },
+ "Communications": {
+  "Internet country code": {
+   "text": ".bf"
+  }
+ }
+}

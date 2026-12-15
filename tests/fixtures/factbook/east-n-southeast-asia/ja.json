@@ -1,0 +1,114 @@
+{
+ "Introduction": {
+  "Background": {
+   "text": "<p>In 1603, after decades of civil warfare, the Tokugawa shogunate (a military-led, dynastic government) ushered in a long period of relative political stability and isolation from foreign influence. For more than two centuries, this policy enabled Japan to enjoy a flowering of its indigenous culture. Japan opened its ports after signing the Treaty of Kanagawa with the US in 1854 and began to intensively modernize and industrialize. During the late 19th and early 20th centuries, Japan became a regional power that was able to defeat the forces of both China and Russia. It occupied Korea, Formosa (Taiwan), and southern Sakhalin Island. In 1931-32, Japan occupied Manchuria, and in 1937, it launched a full-scale invasion of China. Japan attacked US forces at Pearl Harbor, Hawaii, in 1941, triggering America's entry into World War II, and Japan soon occupied much of East and Southeast Asia. After its defeat in World War II, the country recovered to become an economic power and a US ally. <br><br>While the emperor retains his throne as a symbol of national unity, elected politicians hold the decision-making power. After three decades of unprecedented growth, Japan's economy experienced a major slowdown starting in the 1990s, but the country remains an economic power. In 2011, Japan's strongest-ever earthquake and an accompanying tsunami devastated the northeast part of Honshu, killed thousands, and damaged several nuclear power plants. ABE Shinzo was reelected as prime minister in 2012, and he embarked on ambitious economic and security reforms to improve Japan's economy and bolster the country's international standing. In 2019, ABE became Japan's longest-serving post-war prime minister; he resigned in 2020 and was succeeded by SUGA Yoshihide. KISHIDA Fumio became prime minister in 2021.</p>"
+  }
+ },
+ "Geography": {
+  "Location": {
+   "text": "Eastern Asia, island chain between the North Pacific Ocean and the Sea of Japan, east of the Korean Peninsula"
+  },
+  "Area": {
+   "total ": {
+    "text": "377,915 sq km"
+   },
+   "land": {
+    "text": "364,485 sq km"
+   },
+   "water": {
+    "text": "13,430 sq km"
+   },
+   "note": "<strong>note:</strong> includes Bonin Islands (Ogasawara-gunto), Daito-shoto, Minami-jima, Okino-tori-shima, Ryukyu Islands (Nansei-shoto), and Volcano Islands (Kazan-retto)"
+  },
+  "Coastline": {
+   "text": "29,751 km"
+  },
+  "Elevation": {
+   "highest point": {
+    "text": "Mount Fuji 3,776 m"
+   },
+   "lowest point": {
+    "text": "Hachiro-gata -4 m"
+   },
+   "mean elevation": {
+    "text": "438 m"
+   }
+  },
+  "Climate": {
+   "text": "varies from tropical in south to cool temperate in north"
+  }
+ },
+ "People and Society": {
+  "Population": {
+   "total": {
+    "text": "123,201,945 (2024 est.)"
+   },
+   "male": {
+    "text": "59,875,269"
+   },
+   "female": {
+    "text": "63,326,676"
+   }
+  },
+  "Median age": {
+   "total": {
+    "text": "50.2 years (2025 est.)"
+   },
+   "male": {
+    "text": "48.3 years"
+   },
+   "female": {
+    "text": "51.3 years"
+   }
+  },
+  "Languages": {
+   "Languages": {
+    "text": "Japanese"
+   },
+   "major-language sample(s)": {
+    "text": "<br>必要不可欠な基本情報の源、ワールド・ファクトブック(Japanese)<br><br>The World Factbook, the indispensable source for basic information."
+   }
+  }
+ },
+ "Government": {
+  "Country name": {
+   "conventional long form": {
+    "text": "none"
+   },
+   "conventional short form": {
+    "text": "Japan"
+   },
+   "local long form": {
+    "text": "Nihon-koku/Nippon-koku"
+   },
+   "local short form": {
+    "text": "Nihon/Nippon"
+   },
+   "etymology": {
+    "text": "the English word for Japan comes from the Chinese name for the country, Cipangu; both Nihon and Nippon come from the Japanese words <em>nichi</em>, or \"sun,\" and <em>hon</em>, or \"origin,\"<em> </em>which is frequently translated as \"Land of the Rising Sun\""
+   }
+  },
+  "Government type": {
+   "text": "parliamentary constitutional monarchy"
+  },
+  "Capital": {
+   "name": {
+    "text": "Tokyo"
+   },
+   "geographic coordinates": {
+    "text": "35 41 N, 139 45 E"
+   },
+   "time difference": {
+    "text": "UTC+9 (14 hours ahead of Washington, DC, during Standard Time)"
+   },
+   "etymology": {
+    "text": "originally known as Edo, meaning \"estuary\" because of its location on a bay; the name was changed to Tokyo, meaning \"eastern capital,\" in 1868, as a contrast to Kyoto, the previous capital to the west"
+   }
+  }
+ },
+ "Communications": {
+  "Internet country code": {
+   "text": ".jp"
+  }
+ }
+}

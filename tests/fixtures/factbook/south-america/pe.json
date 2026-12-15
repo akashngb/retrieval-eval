@@ -1,0 +1,113 @@
+{
+ "Introduction": {
+  "Background": {
+   "text": "Ancient Peru was the seat of several prominent Andean civilizations, most notably that of the Incas whose empire was captured by Spanish conquistadors in 1533. Peru declared its independence in 1821, and remaining Spanish forces were defeated in 1824. After a dozen years of military rule, Peru returned to democratic leadership in 1980 but experienced economic problems and the growth of a violent insurgency. President Alberto FUJIMORI's election in 1990 ushered in a decade that saw a dramatic turnaround in the economy and significant progress in curtailing guerrilla activity. Nevertheless, an economic slump and the president's increasing reliance on authoritarian measures in the late 1990s generated mounting dissatisfaction with his regime, which led to his resignation in 2000. <br><br>A caretaker government oversaw a new election in 2001 that installed Alejandro TOLEDO Manrique as the new head of government - Peru's first democratically elected president of indigenous ethnicity. The presidential election of 2006 saw the return of Alan GARCIA Perez who, after a disappointing presidential term from 1985 to 1990, presided over a robust economic rebound. Former army officer Ollanta HUMALA Tasso was elected president in 2011 and carried on the market-oriented economic policies of the three preceding administrations. Pedro Pablo KUCZYNSKI Godard won a very narrow runoff in the 2016 presidential election. Facing impeachment after evidence surfaced of his involvement in a vote-buying scandal, KUCZYNSKI offered his resignation in 2018, and First Vice President Martin Alberto VIZCARRA Cornejo was sworn in as president. In 2019, VIZCARRA invoked his constitutional authority to dissolve Peru's Congress after months of battling with the body over anticorruption reforms. New congressional elections in 2020 resulted in an opposition-led legislature. The Congress impeached VIZCARRA for a second time and removed him from office after accusations of corruption and mishandling of the COVID-19 pandemic. Because of vacancies in the vice-presidential positions, the President of the Peruvian Congress, Manuel MERINO, became the next president. His ascension to office was not well received, and large protests forced his resignation later in 2020. Francisco SAGASTI assumed the position of President of Peru after being appointed President of the Congress the previous day. Jose Pedro CASTILLO Terrones won presidential election in 2021 but was impeached and ousted the following year; his vice president, Dina BOLUARTE, assumed the presidency by constitutional succession in 2022."
+  }
+ },
+ "Geography": {
+  "Location": {
+   "text": "Western South America, bordering the South Pacific Ocean, between Chile and Ecuador"
+  },
+  "Area": {
+   "total ": {
+    "text": "1,285,216 sq km"
+   },
+   "land": {
+    "text": "1,279,996 sq km"
+   },
+   "water": {
+    "text": "5,220 sq km"
+   }
+  },
+  "Coastline": {
+   "text": "2,414 km"
+  },
+  "Elevation": {
+   "highest point": {
+    "text": "Nevado Huascaran 6,746 m"
+   },
+   "lowest point": {
+    "text": "Pacific Ocean 0 m"
+   },
+   "mean elevation": {
+    "text": "1,555 m"
+   }
+  },
+  "Climate": {
+   "text": "varies from tropical in east to dry desert in west; temperate to frigid in Andes"
+  }
+ },
+ "People and Society": {
+  "Population": {
+   "total": {
+    "text": "32,768,614 (2025 est.)"
+   },
+   "male": {
+    "text": "16,016,448"
+   },
+   "female": {
+    "text": "16,752,166"
+   }
+  },
+  "Median age": {
+   "total": {
+    "text": "30.4 years (2025 est.)"
+   },
+   "male": {
+    "text": "29.1 years"
+   },
+   "female": {
+    "text": "31.3 years"
+   }
+  },
+  "Languages": {
+   "Languages": {
+    "text": "Spanish (official) 82.9%, Quechua (official) 13.6%, Aymara (official) 1.6%, Ashaninka 0.3%, other native languages (includes many minor Amazonian languages) 0.8%, other 0.2%, none 0.1%, unspecified 0.7% (2017 est.)"
+   },
+   "major-language sample(s)": {
+    "text": "<br>La Libreta Informativa del Mundo, la fuente indispensable de información básica. (Spanish)<br><br>The World Factbook, the indispensable source for basic information."
+   }
+  }
+ },
+ "Government": {
+  "Country name": {
+   "conventional long form": {
+    "text": "Republic of Peru"
+   },
+   "conventional short form": {
+    "text": "Peru"
+   },
+   "local long form": {
+    "text": "Rep&uacute;blica del Per&uacute;"
+   },
+   "local short form": {
+    "text": "Per&uacute;"
+   },
+   "etymology": {
+    "text": "the name may derive from the Guarani word biru, meaning \"river\""
+   }
+  },
+  "Government type": {
+   "text": "presidential republic"
+  },
+  "Capital": {
+   "name": {
+    "text": "Lima"
+   },
+   "geographic coordinates": {
+    "text": "12 03 S, 77 03 W"
+   },
+   "time difference": {
+    "text": "UTC-5 (same time as Washington, DC, during Standard Time)"
+   },
+   "etymology": {
+    "text": "the name is an early Spanish mispronunciation of the Quechua name <em>Rimak</em>, referring to a god and deriving from the word <em>rima </em>(to speak); Quechua priests used to speak to worshippers from inside statues of their gods"
+   }
+  }
+ },
+ "Communications": {
+  "Internet country code": {
+   "text": ".pe"
+  }
+ }
+}

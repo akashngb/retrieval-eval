@@ -1,0 +1,116 @@
+{
+ "Introduction": {
+  "Background": {
+   "text": "Once the center of power for the large Austro-Hungarian Empire, Austria was reduced to a small republic after its defeat in World War I. Nazi Germany annexed Austria in 1938, and the victorious Allies then occupied the country in 1945. As a result, Austria's status remained unclear for a decade after World War II, until a State Treaty signed in 1955 ended the occupation, recognized Austria's independence, and forbade unification with Germany. A constitutional law that same year declared the country's \"perpetual neutrality\" as a condition for Soviet military withdrawal. Austria joined the EU in 1995, but the obligation to remain neutral kept it from joining NATO, although the country became a member of NATO's Partnership for Peace program in 1995. Austria entered the EU Economic and Monetary Union in 1999."
+  }
+ },
+ "Geography": {
+  "Location": {
+   "text": "Central Europe, north of Italy and Slovenia"
+  },
+  "Area": {
+   "total ": {
+    "text": "83,871 sq km"
+   },
+   "land": {
+    "text": "82,445 sq km"
+   },
+   "water": {
+    "text": "1,426 sq km"
+   }
+  },
+  "Coastline": {
+   "text": "0 km (landlocked)"
+  },
+  "Elevation": {
+   "highest point": {
+    "text": "Grossglockner 3,798 m"
+   },
+   "lowest point": {
+    "text": "Neusiedler See 115 m"
+   },
+   "mean elevation": {
+    "text": "910 m"
+   }
+  },
+  "Climate": {
+   "text": "temperate; continental, cloudy; cold winters with frequent rain and some snow in lowlands and snow in mountains; moderate summers with occasional showers"
+  }
+ },
+ "People and Society": {
+  "Population": {
+   "total": {
+    "text": "9,174,390 (2025 est.)"
+   },
+   "male": {
+    "text": "4,471,802"
+   },
+   "female": {
+    "text": "4,702,588"
+   }
+  },
+  "Median age": {
+   "total": {
+    "text": "44.5 years (2025 est.)"
+   },
+   "male": {
+    "text": "43.6 years"
+   },
+   "female": {
+    "text": "46.3 years"
+   }
+  },
+  "Languages": {
+   "Languages": {
+    "text": "German (official nationwide) 88.6%, Turkish 2.3%, Serbian 2.2%, Croatian (official in Burgenland) 1.6%, other (includes Slovene, official in southern Carinthia, and Hungarian, official in Burgenland) 5.3% (2001 est.)"
+   },
+   "major-language sample(s)": {
+    "text": "<br>Das World Factbook, die unverzichtbare Quelle für grundlegende Informationen. (German)<br><br>The World Factbook, the indispensable source for basic information."
+   }
+  }
+ },
+ "Government": {
+  "Country name": {
+   "conventional long form": {
+    "text": "Republic of Austria"
+   },
+   "conventional short form": {
+    "text": "Austria"
+   },
+   "local long form": {
+    "text": "Republik Oesterreich"
+   },
+   "local short form": {
+    "text": "Oesterreich"
+   },
+   "etymology": {
+    "text": "the name Oesterreich means \"eastern realm\" and dates to the 10th century; the designation refers to the fact that Austria was the easternmost extension of Bavaria and the German peoples; the word Austria is a Latinization of the German name"
+   }
+  },
+  "Government type": {
+   "text": "federal parliamentary republic"
+  },
+  "Capital": {
+   "name": {
+    "text": "Vienna"
+   },
+   "geographic coordinates": {
+    "text": "48 12 N, 16 22 E"
+   },
+   "time difference": {
+    "text": "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)"
+   },
+   "daylight saving time": {
+    "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
+   },
+   "etymology": {
+    "text": "the name may have evolved from the Roman name Vindobona, which was taken from the Celtic words <em>vindo </em>(white) and <em>bona </em>(fort)"
+   }
+  }
+ },
+ "Communications": {
+  "Internet country code": {
+   "text": ".at"
+  }
+ }
+}

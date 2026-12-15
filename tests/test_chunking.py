@@ -15,7 +15,7 @@ from retrieval_eval.chunking import (
     make_chunker,
     word_spans,
 )
-from retrieval_eval.types import Document
+from retrieval_eval.schema import Document
 
 WORDS = st.text(alphabet="abcXYZ019.,;!?:'()-", min_size=1, max_size=8)
 SPACES = st.sampled_from([" ", "  ", "\t", "\n", "\n\n", " \n "])

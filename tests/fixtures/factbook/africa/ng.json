@@ -1,0 +1,111 @@
+{
+ "Introduction": {
+  "Background": {
+   "text": "<p>Nomadic peoples from the Saharan north and agriculturalists from the south settled present-day Niger. The Taureg kingdom of Takedda was one of the largest kingdoms in the north and played a prominent role in regional trade in the 14th century. In the south, the primary ethnic groups were the Songhai-Zarma in the west, the Hausa in the center, and the Kanuri in the east. When European colonizers arrived in the 19th century, the region was an assemblage of disparate local kingdoms.</p> <p>In the late 19th century, the British and French agreed to partition the middle regions of the Niger River, and France began its conquest of what would become the colony of Niger.  France experienced determined local resistance -- particularly during the Tuareg uprising (1916-1917) -- but established a colonial administration in 1922.</p> <p>After achieving independence from France in 1960, Niger experienced single-party or military rule until 1991, when political pressure forced General Ali SAIBOU to allow multiparty elections. Political infighting and democratic backsliding led to coups in 1996 and 1999. In 1999, military officers restored democratic rule and held elections that brought Mamadou TANDJA to power. TANDJA was reelected in 2004 and spearheaded a 2009 constitutional amendment allowing him to extend his presidential term. In 2010, military officers led another coup that deposed TANDJA. ISSOUFOU Mahamadou was elected in 2011 and reelected in 2016. In 2021, BAZOUM Mohamed won the presidential election, marking Niger’s first transition from one democratically elected president to another. Nonetheless, a military junta led by General Abdourahamane TIANI once again seized power in July 2023, detaining President BAZOUM and announcing the creation of a National Council for the Safeguarding of the Homeland (CNSP).<br><br>Niger is one of the poorest countries in the world with minimal government services and insufficient funds to develop its resource base. It is ranked fourth to last in the world on the UN Development Program's Human Development Index of 2023/2024. The largely agrarian and subsistence-based economy is frequently disrupted by extended droughts common to the Sahel region of Africa. The Nigerien Government continues its attempts to diversify the economy through increased oil production and mining projects. In addition, Niger is facing increased security concerns on its borders from various external threats including insecurity in Libya, spillover from the conflict and terrorism in Mali, and violent extremism in northeastern Nigeria.</p>"
+  }
+ },
+ "Geography": {
+  "Location": {
+   "text": "Western Africa, southeast of Algeria"
+  },
+  "Area": {
+   "total ": {
+    "text": "1.267 million sq km"
+   },
+   "land": {
+    "text": "1,266,700 sq km"
+   },
+   "water": {
+    "text": "300 sq km"
+   }
+  },
+  "Coastline": {
+   "text": "0 km (landlocked)"
+  },
+  "Elevation": {
+   "highest point": {
+    "text": "Idoukal-n-Taghes 2,022 m"
+   },
+   "lowest point": {
+    "text": "Niger River 200 m"
+   },
+   "mean elevation": {
+    "text": "474 m"
+   }
+  },
+  "Climate": {
+   "text": "desert; mostly hot, dry, dusty; tropical in extreme south"
+  }
+ },
+ "People and Society": {
+  "Population": {
+   "total": {
+    "text": "27,322,555 (2025 est.)"
+   },
+   "male": {
+    "text": "13,542,629"
+   },
+   "female": {
+    "text": "13,779,926"
+   }
+  },
+  "Median age": {
+   "total": {
+    "text": "15.3 years (2025 est.)"
+   },
+   "male": {
+    "text": "14.9 years"
+   },
+   "female": {
+    "text": "15.6 years"
+   }
+  },
+  "Languages": {
+   "text": "Hausa, Zarma, French (official), Fufulde, Tamashek, Kanuri, Gurmancema, Tagdal",
+   "note": "<strong>note:</strong> represents the most-spoken languages; Niger has 10 national languages: Arabic, Buduma, Fulfuldé, Guimancema, Hausa, Kanuri, Sonay-Zarma, Tamajaq, Tassawaq, and Tubu"
+  }
+ },
+ "Government": {
+  "Country name": {
+   "conventional long form": {
+    "text": "Republic of Niger"
+   },
+   "conventional short form": {
+    "text": "Niger"
+   },
+   "local long form": {
+    "text": "R&eacute;publique du Niger"
+   },
+   "local short form": {
+    "text": "Niger"
+   },
+   "etymology": {
+    "text": "named for the Niger River that passes through the southwest of the country; the name of the river probably comes from the local Tuareg name, <em>egereou n-igereouen </em>(big rivers)"
+   },
+   "note": "<strong>note:</strong> pronounced nee-ZHAIR"
+  },
+  "Government type": {
+   "text": "formerly, semi-presidential republic",
+   "note": "<strong>Note:</strong> on 26 July 2023, the National Council for the Safeguard of the Homeland, a military junta which took control of Niger's government, dissolved all government institutions, and rules by decree"
+  },
+  "Capital": {
+   "name": {
+    "text": "Niamey"
+   },
+   "geographic coordinates": {
+    "text": "13 31 N, 2 07 E"
+   },
+   "time difference": {
+    "text": "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)"
+   },
+   "etymology": {
+    "text": "the origin of the name is unclear; one of many stories says that an African chief told his seven slaves \"<em>Wa niammane</em>,\" meaning \"stay here,\" and the name was later shortened to its present form"
+   }
+  }
+ },
+ "Communications": {
+  "Internet country code": {
+   "text": ".ne"
+  }
+ }
+}

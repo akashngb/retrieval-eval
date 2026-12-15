@@ -1,0 +1,124 @@
+{
+ "Introduction": {
+  "Background": {
+   "text": "France today is one of the most modern countries in the world and is a leader among European nations. It plays an influential global role as a permanent member of the United Nations Security Council, NATO, the G-7, the G-20, the EU, and other multilateral organizations. France rejoined NATO's integrated military command structure in 2009, reversing then President Charles DE GAULLE's 1966 decision to withdraw French forces from NATO. Since 1958, it has constructed a hybrid presidential-parliamentary governing system resistant to the instabilities experienced in earlier, more purely parliamentary administrations. In recent decades, its reconciliation and cooperation with Germany have proved central to the economic integration of Europe, including the introduction of a common currency, the euro, in January 1999. In the early 21st century, five French overseas entities -- French Guiana, Guadeloupe, Martinique, Mayotte, and Reunion -- became French regions and were made part of France proper."
+  }
+ },
+ "Geography": {
+  "Location": {
+   "text": "<strong>metropolitan France:</strong> Western Europe, bordering the Bay of Biscay and English Channel, between Belgium and Spain, southeast of the UK; bordering the Mediterranean Sea, between Italy and Spain<br><br><strong>French Guiana:</strong> Northern South America, bordering the North Atlantic Ocean, between Brazil and Suriname<br><br><strong>Guadeloupe:</strong> Caribbean, islands between the Caribbean Sea and the North Atlantic Ocean, southeast of Puerto Rico<br><br><strong>Martinique:</strong> Caribbean, island between the Caribbean Sea and North Atlantic Ocean, north of Trinidad and Tobago<br><br><strong>Mayotte:</strong> Southern Indian Ocean, island in the Mozambique Channel, about halfway between northern Madagascar and northern Mozambique<br><br><strong>Reunion:</strong> Southern Africa, island in the Indian Ocean, east of Madagascar"
+  },
+  "Area": {
+   "total ": {
+    "text": "643,801 sq km ; 551,500 sq km (metropolitan France)"
+   },
+   "land": {
+    "text": "640,427 sq km ; 549,970 sq km (metropolitan France)"
+   },
+   "water": {
+    "text": "3,374 sq km ; 1,530 sq km (metropolitan France)"
+   },
+   "note": "<strong>note:</strong> the first numbers include the overseas regions of French Guiana, Guadeloupe, Martinique, Mayotte, and Reunion"
+  },
+  "Coastline": {
+   "text": "4,853 km",
+   "note": "<strong>metropolitan France: </strong>3,427 km"
+  },
+  "Elevation": {
+   "highest point": {
+    "text": "Mont Blanc 4,810"
+   },
+   "lowest point": {
+    "text": "Rhone River delta -2 m"
+   },
+   "mean elevation": {
+    "text": "375 m"
+   },
+   "note": "<strong>note:</strong> to assess the possible effects of climate change on the ice and snow cap of Mont Blanc, its surface and peak have been extensively measured in recent years; these new peak measurements have exceeded the traditional height of 4,807 m and have varied between 4,808 m and 4,811 m; the actual rock summit is 4,792 m and is 40 m away from the ice-covered summit"
+  },
+  "Climate": {
+   "text": "<strong>metropolitan France:</strong> generally cool winters and mild summers, but mild winters and hot summers along the Mediterranean; occasional strong, cold, dry, north-to-northwesterly wind known as the mistral<br>",
+   "note": "<strong>French Guiana:</strong> tropical; hot, humid; little seasonal temperature variation <br><br><strong>Guadeloupe and Martinique:</strong> subtropical tempered by trade winds; moderately high humidity; rainy season (June to October); vulnerable to devastating cyclones (hurricanes) every eight years on average <br><br><strong>Mayotte:</strong> tropical; marine; hot, humid, rainy season during northeastern monsoon (November to May); dry season is cooler (May to November) <br><br><strong>Reunion:</strong> tropical, but temperature moderates with elevation; cool and dry (May to November), hot and rainy (November to April)"
+  }
+ },
+ "People and Society": {
+  "Population": {
+   "total": {
+    "text": "68,512,806 (2025 est.)"
+   },
+   "male": {
+    "text": "33,627,639"
+   },
+   "female": {
+    "text": "34,885,167"
+   }
+  },
+  "Median age": {
+   "total": {
+    "text": "42.7 years (2025 est.)"
+   },
+   "male": {
+    "text": "41 years"
+   },
+   "female": {
+    "text": "44.2 years"
+   }
+  },
+  "Languages": {
+   "Languages": {
+    "text": "French (official) 100%, declining regional dialects and languages (Proven&ccedil;al, Breton, Alsatian, Corsican, Catalan, Basque, Flemish, Occitan, Picard)"
+   },
+   "major-language sample(s)": {
+    "text": "<br>The World Factbook, une source indispensable d'informations de base. (French)<br><br>The World Factbook, the indispensable source for basic information."
+   },
+   "note": "<strong>note:</strong> overseas departments - French, Creole patois, Mahorian (a Swahili dialect)"
+  }
+ },
+ "Government": {
+  "Country name": {
+   "conventional long form": {
+    "text": "French Republic"
+   },
+   "conventional short form": {
+    "text": "France"
+   },
+   "local long form": {
+    "text": "R&eacute;publique fran&ccedil;aise"
+   },
+   "local short form": {
+    "text": "France"
+   },
+   "etymology": {
+    "text": "derives from the Latin name <em>Francia, </em>meaning \"Land of the Franks\"; the Franks were a group of Germanic tribes located along the middle and lower Rhine River in the 3rd century A.D.; the origin of the tribal name is unclear but may come from the Old German word <em>franka</em>, meaning \"brave,\" or from a personal name such as Francio or Francus"
+   }
+  },
+  "Government type": {
+   "text": "semi-presidential republic"
+  },
+  "Capital": {
+   "name": {
+    "text": "Paris"
+   },
+   "geographic coordinates": {
+    "text": "48 52 N, 2 20 E"
+   },
+   "time difference": {
+    "text": "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)"
+   },
+   "daylight saving time": {
+    "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
+   },
+   "time zone note": {
+    "text": "applies to metropolitan France only; for its overseas regions the time difference is UTC-4 for Guadeloupe and Martinique, UTC-3 for French Guiana, UTC+3 for Mayotte, and UTC+4 for Reunion"
+   },
+   "etymology": {
+    "text": "name derives from the Parisii, a Celtic tribe that inhabited the area from the 3rd century B.C.; the Celtic settlement became the Roman town of Lutetia Parisiorum (Lutetia of the Parisii); over subsequent centuries it became Parisium and then Paris"
+   }
+  }
+ },
+ "Communications": {
+  "Internet country code": {
+   "text": "metropolitan France - .fr; French Guiana - .gf; Guadeloupe - .gp; Martinique - .mq; Mayotte - .yt; Reunion - .re"
+  }
+ }
+}

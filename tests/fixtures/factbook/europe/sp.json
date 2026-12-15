@@ -1,0 +1,121 @@
+{
+ "Introduction": {
+  "Background": {
+   "text": "<p>Spain's powerful world empire of the 16th and 17th centuries ultimately yielded command of the seas to England.  Spain remained neutral during both World Wars but suffered through a devastating civil war (1936-39) resulting in a dictatorship. A peaceful transition to democracy after the death of dictator Francisco FRANCO in 1975 and rapid economic modernization after Spain joined the EU in 1986 gave Spain a dynamic and rapidly growing economy. After a severe recession in the wake of the global financial crisis in 2008, Spain has posted solid years of GDP growth above the EU average. Unemployment has fallen but remains high, especially among youth. Spain is the euro-zone's fourth-largest economy. The country has faced increased domestic turmoil in recent years due to the independence movement in its restive Catalonia region.</p>"
+  }
+ },
+ "Geography": {
+  "Location": {
+   "text": "Southwestern Europe, bordering the Mediterranean Sea, North Atlantic Ocean, Bay of Biscay, and Pyrenees Mountains; southwest of France"
+  },
+  "Area": {
+   "total ": {
+    "text": "505,370 sq km"
+   },
+   "land": {
+    "text": "498,980 sq km"
+   },
+   "water": {
+    "text": "6,390 sq km"
+   },
+   "note": "<strong>note:</strong> includes two autonomous cities (Ceuta and Melilla), 17 autonomous communities (including Balearic Islands and Canary Islands), and three small Spanish possessions off the coast of Morocco -- Islas Chafarinas, Penon de Alhucemas, and Penon de Velez de la Gomera"
+  },
+  "Coastline": {
+   "text": "4,964 km"
+  },
+  "Elevation": {
+   "highest point": {
+    "text": "Pico de Teide (Tenerife) on Canary Islands 3,718 m"
+   },
+   "lowest point": {
+    "text": "Atlantic Ocean 0 m"
+   },
+   "mean elevation": {
+    "text": "660 m"
+   }
+  },
+  "Climate": {
+   "text": "temperate; clear, hot summers in interior, more moderate and cloudy along coast; cloudy, cold winters in interior, partly cloudy and cool along coast"
+  }
+ },
+ "People and Society": {
+  "Population": {
+   "total": {
+    "text": "47,280,433 (2024 est.)"
+   },
+   "male": {
+    "text": "23,069,327"
+   },
+   "female": {
+    "text": "24,211,106"
+   }
+  },
+  "Median age": {
+   "total": {
+    "text": "47.2 years (2025 est.)"
+   },
+   "male": {
+    "text": "45.7 years"
+   },
+   "female": {
+    "text": "47.8 years"
+   }
+  },
+  "Languages": {
+   "Languages": {
+    "text": "Castilian Spanish (official) 74%, Catalan (official in Catalonia, the Balearic Islands, and the Valencian Community) 17%, Galician (official in Galicia) 7%, Basque (official in the Basque Country and Navarre) 2%, Aranese (official in part of Catalonia) &lt;5,000 speakers"
+   },
+   "major-language sample(s)": {
+    "text": "<br>La Libreta Informativa del Mundo, la fuente indispensable de información básica. (Spanish)<br><br>The World Factbook, the indispensable source for basic information."
+   },
+   "note": "<strong>note:</strong> Aragonese, Aranese Asturian, Calo, and Valencian are also recognized as regional languages "
+  }
+ },
+ "Government": {
+  "Country name": {
+   "conventional long form": {
+    "text": "Kingdom of Spain"
+   },
+   "conventional short form": {
+    "text": "Spain"
+   },
+   "local long form": {
+    "text": "Reino de Espa&ntilde;a"
+   },
+   "local short form": {
+    "text": "Espa&ntilde;a"
+   },
+   "etymology": {
+    "text": "derivation of the name España is uncertain; the Basque words <em>ezpain </em>or <em>espan </em>(\"edge,\" as in a river bank) are possible sources, or the Punic word <em>span</em>, meaning \"rabbit;\" some academics tie it to the god Hesperus from Greco-Roman mythology"
+   }
+  },
+  "Government type": {
+   "text": "parliamentary constitutional monarchy"
+  },
+  "Capital": {
+   "name": {
+    "text": "Madrid"
+   },
+   "geographic coordinates": {
+    "text": "40 24 N, 3 41 W"
+   },
+   "time difference": {
+    "text": "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)"
+   },
+   "daylight saving time": {
+    "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
+   },
+   "time zone note": {
+    "text": "Spain has two time zones, including the Canary Islands (UTC 0)"
+   },
+   "etymology": {
+    "text": "the meaning and origin of the name is unclear; the city grew from a small Moorish fort that was called Majerit in the first recorded mention in A.D. 932; some trace the modern-day name back to the Roman era, with the Latin word <em>materia </em>(materials) as a possible source"
+   }
+  }
+ },
+ "Communications": {
+  "Internet country code": {
+   "text": ".es"
+  }
+ }
+}
